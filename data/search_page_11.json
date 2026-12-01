@@ -244,6 +244,30 @@
       "zip_code": "4270"
     },
     {
+      "pk": 2106,
+      "franchise": 1,
+      "name": "PETROL IZLAKE",
+      "address": "OBREZIJA 6",
+      "lat": 46.150311,
+      "lng": 14.931488,
+      "prices": {
+        "95": 1.395,
+        "dizel": 1.666,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.289,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n05:30-19:00\n\nSobota\n07:00-14:00\n",
+      "zip_code": "1411"
+    },
+    {
       "pk": 2107,
       "franchise": 1,
       "name": "PETROL ČEŠNJICE V TUHINJU",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "05:00-22:00\n",
       "zip_code": "1241"
-    },
-    {
-      "pk": 2122,
-      "franchise": 1,
-      "name": "PETROL ŠKOFJA LOKA - KIDRIČEVA JUG",
-      "address": "KIDRIČEVA CESTA 8",
-      "lat": 46.16681875,
-      "lng": 14.31398429,
-      "prices": {
-        "95": 1.395,
-        "dizel": 1.666,
-        "98": null,
-        "100": 1.737,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.289,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n00:00-06:00, 06:00-22:00, 22:00-00:00\n\nSobota\n00:00-06:00, 06:00-22:00, 22:00-00:00\n\nNedelja, Praznik\n00:00-07:00, 07:00-21:00, 21:00-00:00\n",
-      "zip_code": "4220"
     }
   ],
   "position": null
