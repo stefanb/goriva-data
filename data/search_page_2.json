@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&position=&radius=",
   "results": [
     {
+      "pk": 783,
+      "franchise": 2,
+      "name": "BS MOL DUTOVLJE",
+      "address": "Dutovlje 3b",
+      "lat": 45.755992,
+      "lng": 13.835896,
+      "prices": {
+        "95": 1.395,
+        "dizel": 1.666,
+        "98": null,
+        "100": 1.734,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.289,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Januar / Februar / Marec / Oktober / November / December\nPonedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n07:00-20:00\n\nJanuar / Februar / Marec / Oktober / November / December\nNedelja, Praznik\n08:00-20:00\n\nApril / Maj / Junij / Julij / Avgust / September\nPonedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n07:00-21:00\n\nApril / Maj / Junij / Julij / Avgust / September\nNedelja, Praznik\n08:00-20:00\n",
+      "zip_code": "6221"
+    },
+    {
       "pk": 789,
       "franchise": 2,
       "name": "BS MOL FERNETIČI",
@@ -578,30 +602,6 @@
       "direction": "Koper",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n08:00-18:00\n\nNedelja, Praznik\n09:00-18:00\n",
       "zip_code": "6000"
-    },
-    {
-      "pk": 834,
-      "franchise": 2,
-      "name": "BS MOL NOVA VAS",
-      "address": "Nova vas 1a",
-      "lat": 45.773401,
-      "lng": 14.504678,
-      "prices": {
-        "95": 1.395,
-        "dizel": 1.666,
-        "98": null,
-        "100": 1.734,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.289,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n07:00-19:00\n",
-      "zip_code": "1385"
     }
   ],
   "position": null

@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=5&position=&radius=",
   "results": [
     {
+      "pk": 1941,
+      "franchise": 1,
+      "name": "PETROL OPLOTNICA",
+      "address": "PARTIZANSKA CESTA 31",
+      "lat": 46.38403,
+      "lng": 15.448916,
+      "prices": {
+        "95": 1.395,
+        "dizel": 1.666,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.289,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-19:00\n\nSobota\n07:00-16:00\n\nNedelja, Praznik\n08:00-13:00\n",
+      "zip_code": "2317"
+    },
+    {
       "pk": 1942,
       "franchise": 1,
       "name": "PETROL SELNICA OB DRAVI",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-19:00\n\nSobota\n07:00-19:00\n\nNedelja, Praznik\n08:00-11:30\n",
       "zip_code": "9242"
-    },
-    {
-      "pk": 1969,
-      "franchise": 1,
-      "name": "PETROL ODRANCI",
-      "address": "NASELJE GREDICE 1A",
-      "lat": 46.58197141,
-      "lng": 16.28224598,
-      "prices": {
-        "95": 1.395,
-        "dizel": 1.666,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.289,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "Maribor -> Madžarska",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-21:00\n\nSobota\n07:00-21:00\n\nNedelja, Praznik\n08:00-19:00\n",
-      "zip_code": "9233"
     }
   ],
   "position": null

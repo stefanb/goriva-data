@@ -4,30 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=21&position=&radius=",
   "results": [
     {
-      "pk": 786,
-      "franchise": 2,
-      "name": "BS MOL TRUCK MARIBOR",
-      "address": "Tržaška c. 53a",
-      "lat": 46.52543955,
-      "lng": 15.65123783,
-      "prices": {
-        "95": null,
-        "dizel": 1.666,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "00:00-23:59\n",
-      "zip_code": "2000"
-    },
-    {
       "pk": 788,
       "franchise": 2,
       "name": "BS MOL TRUCK VRTOJBA",
@@ -72,8 +48,32 @@
       },
       "distance": null,
       "direction": "",
-      "open_hours": "Začasno zaprto do 14. december 2026",
+      "open_hours": "Začasno zaprto do 15. december 2026",
       "zip_code": "9223"
+    },
+    {
+      "pk": 2012,
+      "franchise": 1,
+      "name": "PETROL HAJDOŠE",
+      "address": "HAJDOŠE 43D",
+      "lat": 46.42559375,
+      "lng": 15.82734335,
+      "prices": {
+        "95": null,
+        "dizel": null,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Začasno zaprto do 15. december 2026",
+      "zip_code": "2288"
     },
     {
       "pk": 2035,
@@ -120,7 +120,7 @@
       },
       "distance": null,
       "direction": "",
-      "open_hours": "Začasno zaprto do 14. december 2026",
+      "open_hours": "Začasno zaprto do 15. december 2026",
       "zip_code": "4202"
     },
     {
@@ -144,7 +144,7 @@
       },
       "distance": null,
       "direction": "",
-      "open_hours": "Začasno zaprto do 14. december 2026",
+      "open_hours": "Začasno zaprto do 15. december 2026",
       "zip_code": "1373"
     },
     {
@@ -168,7 +168,7 @@
       },
       "distance": null,
       "direction": "",
-      "open_hours": "Začasno zaprto do 14. december 2026",
+      "open_hours": "Začasno zaprto do 15. december 2026",
       "zip_code": "8250"
     },
     {
@@ -192,7 +192,7 @@
       },
       "distance": null,
       "direction": "",
-      "open_hours": "Začasno zaprto do 14. december 2026",
+      "open_hours": "Začasno zaprto do 15. december 2026",
       "zip_code": "3000"
     },
     {
