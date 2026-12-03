@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=15&position=&radius=",
   "results": [
     {
+      "pk": 2236,
+      "franchise": 2,
+      "name": "BS MOL PTUJ ORMOŠKA",
+      "address": "Ormoška cesta 32",
+      "lat": 46.41600383,
+      "lng": 15.88503332,
+      "prices": {
+        "95": 1.395,
+        "dizel": 1.666,
+        "98": null,
+        "100": 1.734,
+        "dizel-premium": 2.114,
+        "avtoplin-lpg": 1.149,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-22:00\n\nNedelja, Praznik\n08:00-20:00\n",
+      "zip_code": "2250"
+    },
+    {
       "pk": 2237,
       "franchise": 3,
       "name": "BS MAXEN TRŽIČ",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "ponedeljek - petek: 6-22\r\nsobota: 7-22\r\nnedelja in praznik: 8-20",
       "zip_code": "2211"
-    },
-    {
-      "pk": 2271,
-      "franchise": 2,
-      "name": "BS MOL MARIBOR STUDENCI",
-      "address": "Ulica heroja Šercerja 60",
-      "lat": 46.548645,
-      "lng": 15.620617,
-      "prices": {
-        "95": 1.395,
-        "dizel": 1.666,
-        "98": null,
-        "100": 1.734,
-        "dizel-premium": 2.114,
-        "avtoplin-lpg": 1.149,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "Maribor",
-      "open_hours": "05:00-23:00\n",
-      "zip_code": "2000"
     }
   ],
   "position": null

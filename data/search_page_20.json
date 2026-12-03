@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=19&position=&radius=",
   "results": [
     {
+      "pk": 828,
+      "franchise": 2,
+      "name": "BS MOL LUKOVICA",
+      "address": "Koseskega cesta 4",
+      "lat": 46.16606,
+      "lng": 14.6896,
+      "prices": {
+        "95": 1.561,
+        "dizel": 1.804,
+        "98": null,
+        "100": 1.859,
+        "dizel-premium": 2.239,
+        "avtoplin-lpg": 1.196,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "Ljubljana",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "1225"
+    },
+    {
       "pk": 837,
       "franchise": 2,
       "name": "BS MOL OBREŽJE JUG",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "00:00-23:59\n",
       "zip_code": "6210"
-    },
-    {
-      "pk": 2032,
-      "franchise": 1,
-      "name": "PETROL VIPAVA AC - SEVER",
-      "address": "GORIŠKA CESTA 3A",
-      "lat": 45.829264,
-      "lng": 13.958807,
-      "prices": {
-        "95": 1.563,
-        "dizel": 1.804,
-        "98": null,
-        "100": 1.858,
-        "dizel-premium": 2.239,
-        "avtoplin-lpg": 1.198,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "00:00-23:59\n",
-      "zip_code": "5271"
     }
   ],
   "position": null
