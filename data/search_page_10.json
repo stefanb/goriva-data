@@ -508,30 +508,6 @@
       "zip_code": "4240"
     },
     {
-      "pk": 2084,
-      "franchise": 1,
-      "name": "PETROL KRANJ - STANETA ŽAGARJA 58B",
-      "address": "CESTA STANETA ŽAGARJA 58B",
-      "lat": 46.24334118,
-      "lng": 14.36914271,
-      "prices": {
-        "95": 1.395,
-        "dizel": 1.666,
-        "98": null,
-        "100": 1.737,
-        "dizel-premium": 2.117,
-        "avtoplin-lpg": null,
-        "KOEL": 1.289,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-19:00\n\nSobota\n08:00-13:00\n",
-      "zip_code": "4000"
-    },
-    {
       "pk": 2085,
       "franchise": 1,
       "name": "PETROL PODKOREN",
@@ -602,6 +578,30 @@
       "direction": "",
       "open_hours": "Ponedeljek\n09:00-12:00, 12:30-16:00\n\nTorek\n09:00-12:00, 12:30-16:00\n\nSreda\n09:00-12:00, 12:30-18:00\n\nČetrtek\n09:00-12:00, 12:30-16:00\n\nPetek\n09:00-12:00, 12:30-16:00\n\nSobota\n08:00-10:00, 10:30-13:00\n",
       "zip_code": "1223"
+    },
+    {
+      "pk": 2091,
+      "franchise": 1,
+      "name": "PETROL BOHINJSKA BISTRICA",
+      "address": "SAVSKA CESTA 22",
+      "lat": 46.27794883,
+      "lng": 13.9514971,
+      "prices": {
+        "95": 1.395,
+        "dizel": 1.666,
+        "98": null,
+        "100": 1.737,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.289,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-20:00\n\nSobota\n07:00-20:00\n\nNedelja, Praznik\n07:00-13:00, 13:50-20:00\n",
+      "zip_code": "4264"
     }
   ],
   "position": null

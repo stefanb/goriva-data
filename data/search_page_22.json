@@ -4,30 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=21&position=&radius=",
   "results": [
     {
-      "pk": 786,
-      "franchise": 2,
-      "name": "BS MOL TRUCK MARIBOR",
-      "address": "Tržaška c. 53a",
-      "lat": 46.52543955,
-      "lng": 15.65123783,
-      "prices": {
-        "95": null,
-        "dizel": 1.666,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "00:00-23:59\n",
-      "zip_code": "2000"
-    },
-    {
       "pk": 788,
       "franchise": 2,
       "name": "BS MOL TRUCK VRTOJBA",
@@ -122,6 +98,30 @@
       "direction": "",
       "open_hours": "Začasno zaprto do 23. julij 2026",
       "zip_code": "6310"
+    },
+    {
+      "pk": 2084,
+      "franchise": 1,
+      "name": "PETROL KRANJ - STANETA ŽAGARJA 58B",
+      "address": "CESTA STANETA ŽAGARJA 58B",
+      "lat": 46.24334118,
+      "lng": 14.36914271,
+      "prices": {
+        "95": null,
+        "dizel": null,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Začasno zaprto do 19. december 2026",
+      "zip_code": "4000"
     },
     {
       "pk": 2086,

@@ -4,30 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=20&position=&radius=",
   "results": [
     {
-      "pk": 2000,
-      "franchise": 1,
-      "name": "PETROL VRTOJBA AC - JUG",
-      "address": "MEDNARODNI PREHOD 4A",
-      "lat": 45.91934,
-      "lng": 13.627636,
-      "prices": {
-        "95": 1.643,
-        "dizel": 1.884,
-        "98": null,
-        "100": 1.958,
-        "dizel-premium": 2.339,
-        "avtoplin-lpg": 1.208,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-23:00\n\nSobota\n06:00-23:00\n\nNedelja, Praznik\n08:00-21:00\n",
-      "zip_code": "5290"
-    },
-    {
       "pk": 2008,
       "franchise": 1,
       "name": "PETROL ŠEMPAS AC - JUG",
@@ -602,6 +578,30 @@
       "direction": "",
       "open_hours": "00:00-23:59\n",
       "zip_code": "9220"
+    },
+    {
+      "pk": 786,
+      "franchise": 2,
+      "name": "BS MOL TRUCK MARIBOR",
+      "address": "Tržaška c. 53a",
+      "lat": 46.52543955,
+      "lng": 15.65123783,
+      "prices": {
+        "95": null,
+        "dizel": 1.666,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "2000"
     }
   ],
   "position": null

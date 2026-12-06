@@ -4,30 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=13&position=&radius=",
   "results": [
     {
-      "pk": 2177,
-      "franchise": 1,
-      "name": "PETROL VITANJE",
-      "address": "DOLIŠKA CESTA 24",
-      "lat": 46.38539537,
-      "lng": 15.29788765,
-      "prices": {
-        "95": 1.395,
-        "dizel": 1.666,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.289,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-11:30, 12:00-16:00\n\nSobota\n07:00-10:30, 11:00-12:00\n\nNedelja, Praznik\n08:30-12:00\n",
-      "zip_code": "3205"
-    },
-    {
       "pk": 2178,
       "franchise": 1,
       "name": "PETROL CELJE - KIDRIČEVA JUG",
@@ -602,6 +578,30 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:30-21:00\n\nSobota\n07:00-21:00\n",
       "zip_code": "3000"
+    },
+    {
+      "pk": 2205,
+      "franchise": 1,
+      "name": "PETROL NAZARJE",
+      "address": "SAVINJSKA CESTA 11",
+      "lat": 46.322491,
+      "lng": 14.950163,
+      "prices": {
+        "95": 1.395,
+        "dizel": 1.666,
+        "98": null,
+        "100": 1.737,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.289,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n00:00-06:00, 06:00-20:00, 20:00-00:00\n\nSobota\n00:00-07:00, 07:00-20:00, 20:00-00:00\n\nNedelja, Praznik\n00:00-08:00, 08:00-19:00, 19:00-00:00\n",
+      "zip_code": "3331"
     }
   ],
   "position": null
