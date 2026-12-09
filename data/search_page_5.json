@@ -4,30 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=4&position=&radius=",
   "results": [
     {
-      "pk": 1579,
-      "franchise": 2,
-      "name": "BS MOL ŠENTILJ",
-      "address": "MARIBORSKA CESTA 6",
-      "lat": 46.677917,
-      "lng": 15.652583,
-      "prices": {
-        "95": 1.428,
-        "dizel": 1.668,
-        "98": null,
-        "100": 1.759,
-        "dizel-premium": 2.119,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Nedelja, Praznik\n08:00-20:00\n\nPonedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-22:00\n",
-      "zip_code": ""
-    },
-    {
       "pk": 1580,
       "franchise": 2,
       "name": "BS MOL PTUJ",
@@ -176,8 +152,8 @@
       "franchise": 2,
       "name": "BS MOL BRATISLAVSKA",
       "address": "BRATISALVSKA CESTA 11",
-      "lat": 46.062837,
-      "lng": 14.550083,
+      "lat": 46.06497,
+      "lng": 14.55131,
       "prices": {
         "95": 1.428,
         "dizel": 1.668,
@@ -602,6 +578,30 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-19:00\n\nSobota\n07:00-19:00\n\nNedelja, Praznik\n08:00-13:00\n",
       "zip_code": "2319"
+    },
+    {
+      "pk": 1939,
+      "franchise": 1,
+      "name": "PETROL SLIVNICA ZAHOD",
+      "address": "POT K ČRPALKI 5",
+      "lat": 46.482509,
+      "lng": 15.654919,
+      "prices": {
+        "95": 1.428,
+        "dizel": 1.668,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.291,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-20:00\n\nSobota\n06:00-20:00\n\nNedelja, Praznik\n08:00-19:00\n",
+      "zip_code": "2312"
     }
   ],
   "position": null
