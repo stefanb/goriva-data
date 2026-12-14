@@ -15055,7 +15055,7 @@
         "zip_code": "1290",
         "open_hours": "neprenehoma 24/7",
         "direction": "",
-        "price_95": 1.465,
+        "price_95": null,
         "price_dizel": 1.668,
         "price_98": null,
         "price_100": null,
@@ -15545,8 +15545,8 @@
         "zip_code": "2342",
         "open_hours": "Odpiralni čas: PONEDELJEK - NEDELJA: 06:00 - 22:00",
         "direction": "",
-        "price_95": 1.622,
-        "price_dizel": 1.81,
+        "price_95": 1.427,
+        "price_dizel": 1.667,
         "price_98": null,
         "price_100": null,
         "price_dizel-premium": null,
@@ -16977,6 +16977,37 @@
         "price_100": 1.755,
         "price_dizel-premium": 2.119,
         "price_avtoplin-lpg": 0.995,
+        "price_KOEL": null,
+        "price_hvo": null,
+        "price_cng": null,
+        "price_lng": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2379,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8032906,
+          45.5762015
+        ]
+      },
+      "properties": {
+        "pk": 2379,
+        "franchise": 15,
+        "franchise_name": "Mombly d.o.o.",
+        "name": "DISCONT OiL - BS Plavje",
+        "address": "plavje 35a",
+        "zip_code": "6281",
+        "open_hours": "Odpiralni čas: \r\nPONEDELJEK - NEDELJA: 06:00 - 22:00",
+        "direction": "",
+        "price_95": 1.425,
+        "price_dizel": 1.665,
+        "price_98": null,
+        "price_100": null,
+        "price_dizel-premium": null,
+        "price_avtoplin-lpg": 0.899,
         "price_KOEL": null,
         "price_hvo": null,
         "price_cng": null,

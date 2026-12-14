@@ -1,5 +1,5 @@
 {
-  "count": 548,
+  "count": 549,
   "next": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=2&position=&radius=",
   "previous": null,
   "results": [
@@ -412,6 +412,54 @@
       "zip_code": "2000"
     },
     {
+      "pk": 2379,
+      "franchise": 15,
+      "name": "DISCONT OiL - BS Plavje",
+      "address": "plavje 35a",
+      "lat": 45.5762015,
+      "lng": 13.8032906,
+      "prices": {
+        "95": 1.425,
+        "dizel": 1.665,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": 0.899,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Odpiralni čas: \r\nPONEDELJEK - NEDELJA: 06:00 - 22:00",
+      "zip_code": "6281"
+    },
+    {
+      "pk": 2327,
+      "franchise": 15,
+      "name": "DISCONT OiL - BS Bezena",
+      "address": "Bezena 99",
+      "lat": 46.5499175582367,
+      "lng": 15.538353293954877,
+      "prices": {
+        "95": 1.427,
+        "dizel": 1.667,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Odpiralni čas: PONEDELJEK - NEDELJA: 06:00 - 22:00",
+      "zip_code": "2342"
+    },
+    {
       "pk": 769,
       "franchise": 2,
       "name": "BS MOL BRESTOVICA",
@@ -554,54 +602,6 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-20:00\n\nNedelja, Praznik\n09:00-18:00\n",
       "zip_code": "6215"
-    },
-    {
-      "pk": 779,
-      "franchise": 2,
-      "name": "BS MOL DOL PRI LJUBLJANI",
-      "address": "Podgora pri Dolskem 40",
-      "lat": 46.090168,
-      "lng": 14.650805,
-      "prices": {
-        "95": 1.428,
-        "dizel": 1.668,
-        "98": null,
-        "100": 1.759,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.291,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-21:00\n\nSobota\n07:00-20:00\n\nNedelja, Praznik\n08:00-20:00\n\nNedelja, Praznik\n08:00-20:00\n",
-      "zip_code": "1262"
-    },
-    {
-      "pk": 780,
-      "franchise": 2,
-      "name": "BS MOL DRAVOGRAD",
-      "address": "Koroška c. 49",
-      "lat": 46.59033,
-      "lng": 15.01542,
-      "prices": {
-        "95": 1.428,
-        "dizel": 1.668,
-        "98": null,
-        "100": 1.759,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.291,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Januar / Februar / Marec / April / Oktober / November / December\nPonedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n05:30-20:00\n\nMaj / Junij / Julij / Avgust / September\nPonedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n07:00-21:00\n\nNedelja, Praznik\n07:00-20:00\n",
-      "zip_code": "2370"
     }
   ],
   "position": null
