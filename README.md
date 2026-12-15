@@ -13,26 +13,26 @@ Ministrstvo za gospodarski razvoj in tehnologijo - https://www.rtvslo.si/gospoda
 
 ## Data model
 
-`PK` = primary key (several `PK` fields form a composite key), `FK` = foreign key, `UK` = unique. These are logical relations: the files are plain JSON and CSV, so nothing enforces them. The field shown as `*pk` is named `pk` in the files (Mermaid reserves the bare word).
+`PK` = primary key (several `PK` fields form a composite key), `FK` = foreign key, `UK` = unique. These are logical relations: the files are plain JSON and CSV, so nothing enforces them.
 
 ### Latest snapshot (`data/`)
 
 ```mermaid
 erDiagram
     franchise["franchise.json"] {
-        int *pk PK
+        int `pk` PK
         string name
         string marker "map icon URL, nullable"
         string marker_hover "map icon URL, nullable"
     }
     fuel["fuel.json"] {
-        int *pk PK
+        int `pk` PK
         string code UK "e.g. 95, dizel, KOEL"
         string name
         string long_name
     }
     station["search.json results"] {
-        int *pk PK
+        int `pk` PK
         int franchise FK "franchise.pk"
         string name
         string address
@@ -61,17 +61,17 @@ erDiagram
 ```mermaid
 erDiagram
     franchises["franchises.csv"] {
-        int *pk PK
+        int `pk` PK
         string name
     }
     fuels["fuels.csv"] {
-        int *pk PK
+        int `pk` PK
         string code UK "referenced by the fuel columns"
         string name
         string long_name
     }
     stations["stations.csv"] {
-        int *pk PK
+        int `pk` PK
         int franchise_pk FK "latest franchise"
         string name
         string address
@@ -108,7 +108,7 @@ erDiagram
         int franchise_pk FK "franchises.pk"
     }
     stations_geocoded["stations_geocoded.csv"] {
-        int *pk PK, FK "stations.pk"
+        int `pk` PK, FK "stations.pk"
         string name
         string address
         string zip_code
