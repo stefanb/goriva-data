@@ -24,6 +24,87 @@ Prices are in **EUR per litre** (EUR/kg for CNG/LNG) as reported by the source.
 | [`franchises.csv`](franchises.csv) | `pk,name` | Franchises (brands). Includes franchises that no longer exist at the source. |
 | [`state.json`](state.json) | | Last processed commit; used by the incremental update. |
 
+### Data model
+
+`PK` = primary key (several `PK` fields form a composite key), `FK` = foreign key, `UK` = unique. These are logical relations: the files are plain CSV, so nothing enforces them.
+
+```mermaid
+erDiagram
+    franchises["franchises.csv"] {
+        int `pk` PK
+        string name
+    }
+    fuels["fuels.csv"] {
+        int `pk` PK
+        string code UK "referenced by the fuel columns"
+        string name
+        string long_name
+    }
+    stations["stations.csv"] {
+        int `pk` PK
+        int franchise_pk FK "latest franchise"
+        string name
+        string address
+        string zip_code
+        float lat
+        float lng
+        datetime first_seen FK "snapshots.ts"
+        datetime last_seen FK "snapshots.ts, empty = still present"
+    }
+    snapshots["snapshots.csv"] {
+        datetime ts PK "UTC"
+        string commit UK "git commit of data/"
+        int count "stations reported by the API"
+        int pages "result pages fetched"
+        int stations "distinct stations"
+        int duplicates "stations seen on two pages"
+        int changes "price rows emitted"
+    }
+    prices["prices/YEAR.csv"] {
+        datetime ts PK, FK "snapshots.ts"
+        int station_pk PK, FK "stations.pk"
+        string fuel PK, FK "fuels.code"
+        decimal price "empty = not offered"
+    }
+    daily["daily/YEAR.csv"] {
+        date date PK "Europe/Ljubljana"
+        int station_pk PK, FK "stations.pk"
+        string fuel PK, FK "fuels.code"
+        decimal price "empty = not offered"
+    }
+    station_franchise["station_franchise.csv"] {
+        datetime ts PK, FK "snapshots.ts"
+        int station_pk PK, FK "stations.pk"
+        int franchise_pk FK "franchises.pk"
+    }
+    stations_geocoded["stations_geocoded.csv"] {
+        int `pk` PK, FK "stations.pk"
+        string name
+        string address
+        string zip_code
+        float lat "as published"
+        float lng "as published"
+        string method "address or reverse"
+        string gurs_address "official address"
+        float gurs_lat
+        float gurs_lng
+        int distance_m
+        string error "why the address was not geocoded"
+    }
+
+    franchises ||--o{ stations : "latest brand"
+    franchises ||--o{ station_franchise : "brand as of ts"
+    stations ||--|{ station_franchise : "brand changes"
+    stations ||--o{ prices : "price changes"
+    stations ||--o{ daily : "daily price changes"
+    stations ||--o| stations_geocoded : "address check"
+    fuels ||--o{ prices : "code"
+    fuels ||--o{ daily : "code"
+    snapshots ||--o{ prices : "observed in"
+    snapshots ||--o{ station_franchise : "observed in"
+    snapshots ||--o{ stations : "first and last seen in"
+```
+
 ### [`prices/<year>.csv`](prices/) semantics
 
 - A row means: *in the snapshot taken at `ts`, the price of `fuel` at station
