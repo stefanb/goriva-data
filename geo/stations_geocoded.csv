@@ -33,7 +33,7 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 797,BS MOL ILIRSKA BISTRICA,Bazoviška 45,6250,45.559604,14.244346,address,"Bazoviška cesta 45, 6250 Ilirska Bistrica",45.55952,14.24417,17,
 798,BS MOL IZOLA,Prešernova cesta 1a,6310,45.53687,13.66795,address,"Prešernova cesta / Strada France Prešeren 1a, 6310 Izola - Isola",45.53695,13.66800,10,
 799,BS MOL IZOLA SEVER,Prešernova 2a,6310,45.537905,13.668631,address,"Prešernova cesta / Strada France Prešeren 2a, 6310 Izola - Isola",45.53774,13.66824,36,
-800,BS MOL KAMNIK,Perovo 32,1240,46.208865,14.606844,reverse,"Perovo 24, 1241 Kamnik",46.20909,14.60716,35,address not found
+800,BS MOL KAMNIK,Perovo 32,1240,46.20712,14.60451,reverse,"Perovo 32, 1241 Kamnik",46.20714,14.60454,3,address not found
 801,BS MOL KOČEVJE GORNJE LOŽINE,Gornje Ložine 1a,1332,45.689289,14.7997,address,"Gornje Ložine 1a, 1332 Stara Cerkev",45.68864,14.80087,116,
 802,BS MOL KOMEN,Komen 119a,6223,45.816868,13.745429,address,"Komen 119a, 6223 Komen",45.81690,13.74536,6,
 803,BS MOL KOMENDA,Potok pri Komendi 8,1218,46.205702,14.52399,address,"Potok pri Komendi 8, 1218 Komenda",46.20575,14.52395,6,
@@ -52,7 +52,7 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 816,BS MOL LJUBLJANA LETALIŠKA,Letališka c. 33b,1000,46.062474,14.570349,address,"Letališka cesta 33b, 1000 Ljubljana",46.06247,14.57025,8,
 817,BS MOL LJUBLJANA LITIJSKA,Litijska c. 40,1000,46.047401,14.546097,address,"Litijska cesta 40, 1000 Ljubljana",46.04732,14.54633,20,
 818,BS MOL LJUBLJANA CELOVŠKA,Celovška c. 455,1210,46.09891,14.460958,address,"Celovška cesta 455, 1210 Ljubljana - Šentvid",46.09879,14.46109,17,
-819,BS MOL LJUBLJANA ZALOŠKA JUG,Zaloška 158,1000,46.05628,14.562775,address,"Zaloška cesta 158, 1000 Ljubljana",46.05592,14.55872,315,
+819,BS MOL LJUBLJANA ZALOŠKA JUG,Zaloška 158,1000,46.05589,14.5587,address,"Zaloška cesta 158, 1000 Ljubljana",46.05592,14.55872,4,
 820,BS MOL LJUBLJANA ZALOŠKA SEVER,Zaloška 157,1000,46.056444,14.55814,address,"Zaloška cesta 157, 1000 Ljubljana",46.05635,14.54862,735,
 821,BS MOL LJUTOMER,Kolodvorska 7a,9240,46.5289,16.19006,address,"Kolodvorska ulica 7a, 9240 Ljutomer",46.52882,16.19015,11,
 822,BS MOL LOKEV,Lokev 1a,6219,45.66133,13.91942,address,"Lokev 1a, 6219 Lokev",45.66133,13.91942,0,
@@ -155,7 +155,7 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 1590,BS MOL RUDNIK,PREMRLOVA ULICA 10,1000,46.01729,14.530471,address,"Premrlova ulica 10, 1000 Ljubljana",46.01730,14.53032,12,
 1591,BS MOL VODICE,ŠKOFJELOŠKA CESTA 14,,46.185997,14.487635,reverse,"Škofjeloška cesta 14, 1217 Vodice",46.18602,14.48750,11,multiple addresses match
 1592,BS MOL AJDOVŠČINA,Mirce 10,5270,45.880481,13.905018,address,"Mirce 10, 5270 Ajdovščina",45.88065,13.90285,169,
-1593,BS MOL BRATISLAVSKA,BRATISALVSKA CESTA 11,1000,46.062837,14.550083,reverse,"Španska ulica 1, 1000 Ljubljana",46.06283,14.54834,134,address not found
+1593,BS MOL BRATISLAVSKA,BRATISALVSKA CESTA 11,1000,46.06497,14.55131,reverse,"Bratislavska cesta 11, 1000 Ljubljana",46.06510,14.55138,15,address not found
 1921,PETROL MARIBOR - TRŽAŠKA 36,TRŽAŠKA CESTA 36,2000,46.53769944,15.64633113,address,"Tržaška cesta 36, 2000 Maribor",46.53768,15.64618,12,
 1922,PETROL MARIBOR - MLINSKA,MLINSKA ULICA 33,2000,46.5573545,15.65508386,address,"Mlinska ulica 33, 2000 Maribor",46.55733,15.65493,12,
 1923,PETROL ŠENTILJ AC - ZAHOD,CESTA 2. JULIJA 19,2212,46.68509786,15.64986497,address,"Cesta 2. julija 19, 2212 Šentilj v Slov. goricah",46.68507,15.64970,13,
@@ -259,7 +259,7 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 2021,PETROL SLOVENSKA BISTRICA - LJUBLJANSKA KROŽIŠČE,LJUBLJANSKA CESTA 45,2310,46.387184,15.569006,address,"Ljubljanska cesta 45, 2310 Slovenska Bistrica",46.38702,15.56911,20,
 2022,PETROL PTUJ - ZAGREBŠKA,ZAGREBŠKA CESTA 49B,2250,46.40705215,15.866315,address,"Zagrebška cesta 49b, 2250 Ptuj",46.40706,15.86613,14,
 2023,PETROL MARIBOR - PUHOVA,PUHOVA ULICA 3,2000,46.54782826,15.67767389,address,"Puhova ulica 3, 2000 Maribor",46.54781,15.67752,12,
-2024,PETROL PTUJ - DORNAVSKA,DORNAVSKA CESTA 6B,2250,46.42336766,15.88908401,address,"Dornavska cesta 6b, 2250 Ptuj",46.42587,15.89347,436,
+2024,PETROL PTUJ - DORNAVSKA,DORNAVSKA CESTA 6B,2250,46.42585,15.89348,address,"Dornavska cesta 6b, 2250 Ptuj",46.42587,15.89347,2,
 2025,PETROL MARIBOR - TRŽAŠKA 11,TRŽAŠKA CESTA 11,2000,46.53817035,15.64737991,address,"Tržaška cesta 11, 2000 Maribor",46.53831,15.64736,16,
 2026,PETROL LORMANJE AC - JUG,LORMANJE 22C,2230,46.564825,15.826899,address,"Lormanje 22c, 2230 Lenart v Slov. goricah",46.56433,15.82701,56,
 2027,PETROL PINCE AC - JUG,PINCE-MAROF 55,9220,46.521752,16.51791,address,"Pince-Marof / Pince major 55, 9220 Lendava - Lendva",46.52175,16.51792,1,
@@ -281,7 +281,7 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 2043,PETROL LJUBLJANA - RUDNIK VZHOD,DOLENJSKA CESTA 157A,1000,46.01990066,14.54272853,address,"Dolenjska cesta 157a, 1000 Ljubljana",46.01991,14.54272,1,
 2044,PETROL LJUBLJANA - DUNAJSKA 133,DUNAJSKA CESTA 133,1000,46.07883295,14.51209267,address,"Dunajska cesta 133, 1000 Ljubljana",46.07886,14.51202,6,
 2045,PETROL LJUBLJANA - ŠMARTINSKA 101,ŠMARTINSKA CESTA 101,1000,46.066152,14.531219,address,"Šmartinska cesta 101, 1000 Ljubljana",46.06611,14.53104,15,
-2046,PETROL LJUBLJANA - TRŽAŠKA 130,TRŽAŠKA CESTA 130,1000,46.03844761,14.46933955,address,"Tržaška cesta 130, 1000 Ljubljana",46.03864,14.46949,24,
+2046,PETROL LJUBLJANA - TRŽAŠKA 130,TRŽAŠKA CESTA 130,1000,46.12909,14.99704,address,"Tržaška cesta 130, 1000 Ljubljana",46.03864,14.46949,41912,
 2047,PETROL LJUBLJANA - CELOVŠKA 251,CELOVŠKA CESTA 251,1000,46.08132492,14.47901865,address,"Celovška cesta 251, 1000 Ljubljana",46.08134,14.47901,2,
 2048,PETROL LJUBLJANA - TIVOLSKA,TIVOLSKA CESTA 43,1000,46.0580724,14.50344546,address,"Tivolska cesta 43, 1000 Ljubljana",46.05808,14.50344,1,
 2049,PETROL LJUBLJANA - ŠMARTINSKA 150,ŠMARTINSKA CESTA 150,1000,46.06921194,14.54248084,address,"Šmartinska cesta 150, 1000 Ljubljana",46.06920,14.54246,2,
@@ -420,14 +420,14 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 2182,PETROL BISTRICA OB SOTLI,HRASTJE OB BISTRICI 1A,3256,46.0620292,15.6554536,address,"Hrastje ob Bistrici 1a, 3256 Bistrica ob Sotli",46.06206,15.65532,11,
 2183,PETROL PONIKVA,PONIKVA 36A,3232,46.25437076,15.44383892,address,"Ponikva 36a, 3232 Ponikva",46.25438,15.44371,10,
 2184,PETROL SOLČAVA,SOLČAVA 12A,3335,46.419206,14.69457786,address,"Solčava 12a, 3335 Solčava",46.41919,14.69453,4,
-2185,PETROL PLANINA,PLANINA PRI SEVNICI 65H,3225,46.09842192,15.39765344,address,"Planina pri Sevnici 65h, 3225 Planina pri Sevnici",46.10119,15.41108,1080,
+2185,PETROL PLANINA,PLANINA PRI SEVNICI 65H,3225,46.10121,15.41106,address,"Planina pri Sevnici 65h, 3225 Planina pri Sevnici",46.10119,15.41108,3,
 2186,PETROL ROGAŠKA SLATINA,SPODNJE NEGONJE 27A,3250,46.25266116,15.61686431,address,"Spodnje Negonje 27a, 3250 Rogaška Slatina",46.25267,15.61671,12,
 2187,PETROL ŠEMPETER V SAVINJSKI DOLINI,RIMSKA CESTA 106,3311,46.25830238,15.11406404,address,"Rimska cesta 106, 3311 Šempeter v Savinjski dolini",46.25830,15.11398,6,
 2188,PETROL LAŠKO,CELJSKA CESTA 40,3270,46.16731495,15.2329947,address,"Celjska cesta 40, 3270 Laško",46.16723,15.23284,15,
 2189,PETROL GORNJI GRAD,SPODNJI TRG 34,3342,46.29907149,14.81925704,address,"Spodnji trg 34, 3342 Gornji Grad",46.29906,14.81920,5,
 2190,PETROL CELJE - LANOVŽ,IPAVČEVA ULICA 19,3000,46.23718054,15.25657342,address,"Ipavčeva ulica 19, 3000 Celje",46.23719,15.25647,8,
 2191,PETROL ŠOŠTANJ,AŠKERČEVA CESTA 7,3325,46.37530944,15.04892524,address,"Aškerčeva cesta 7, 3325 Šoštanj",46.37530,15.04884,7,
-2192,PETROL RADEČE,ULICA MILANA MAJCNA 40,1433,46.06279673,15.18155904,address,"Ulica Milana Majcna 40, 1433 Radeče",46.05950,15.18724,571,
+2192,PETROL RADEČE,ULICA MILANA MAJCNA 40,1433,46.05938,15.1872,address,"Ulica Milana Majcna 40, 1433 Radeče",46.05950,15.18724,14,
 2193,PETROL VELENJE - CELJSKA VZHOD,CELJSKA CESTA 53,3320,46.350795,15.13198,address,"Celjska cesta 53, 3320 Velenje",46.35091,15.13184,17,
 2194,PETROL VELENJE - PARTIZANSKA,PARTIZANSKA CESTA 6,3320,46.35917056,15.10632852,address,"Partizanska cesta 6, 3320 Velenje",46.35917,15.10623,8,
 2195,PETROL ŠMARJE PRI JELŠAH,ROGAŠKA CESTA 48,3240,46.23164686,15.52842878,address,"Rogaška cesta 48, 3240 Šmarje pri Jelšah",46.23170,15.52858,13,
@@ -502,16 +502,16 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 2264,SHELL JESENICE,SPODNJI PLAVZ 6B,4270,46.444186,14.026966,address,"Spodnji Plavž 6b, 4270 Jesenice",46.44417,14.03006,237,
 2265,SHELL TRUCK CENTER MARIBOR FRAM,TURNEJEVA ULICA 35,2313,46.449892,15.651698,reverse,"Turnerjeva ulica 35, 2313 Fram",46.44998,15.65334,126,address not found
 2266,SHELL FRAM MARIBOR RETAIL,TURNEJEVA ULICA 35,2313,46.449892,15.651698,reverse,"Turnerjeva ulica 35, 2313 Fram",46.44998,15.65334,126,address not found
-2267,EKO-NAFTA d.o.o.,"Trimlini 65A, 9220 Lendava - Lendva",9220,46.5429019,16.4429144,address,"Trimlini / Hármasmalom 65a, 9220 Lendava - Lendva",46.54289,16.44294,2,
+2267,EKO-NAFTA,"Trimlini 65A, 9220 Lendava - Lendva",9220,46.5429019,16.4429144,address,"Trimlini / Hármasmalom 65a, 9220 Lendava - Lendva",46.54289,16.44294,2,
 2268,BS Pesniška vrata,Pesnica pri Mariboru 32e,2211,46.601243,15.674333,address,"Pesnica pri Mariboru 32e, 2211 Pesnica pri Mariboru",46.60117,15.67463,24,
 2269,Butan plin - črpalka avtoplina v Ljubljani,Verovškova ulica 70,1000,46.080815,14.501862,address,"Verovškova ulica 70, 1000 Ljubljana",46.08119,14.50219,49,
 2270,Butan plin - črpalka avtoplina v Izoli,Polje 6a,6310,45.537987,13.670166,address,"Polje / Polje 6a, 6310 Izola - Isola",45.53778,13.67062,42,
 2271,BS MOL MARIBOR STUDENCI,Ulica heroja Šercerja 60,2000,46.548645,15.620617,address,"Ulica heroja Šercerja 60, 2000 Maribor",46.54905,15.62070,45,
 2272,PETROL BLED - SELIŠKA,SELIŠKA CESTA 4C,4260,46.370163,14.116395,address,"Seliška cesta 4c, 4260 Bled",46.37017,14.11633,5,
-2273,ECO OIL MARIBOR,ZAGREBŠKA CESTA 24,2000,46.534411,15.6574563,address,"Zagrebška cesta 24, 2000 Maribor",46.53438,15.65723,18,
+2273,ECO OIL MARIBOR,ZAGREBŠKA CESTA 24,2000,46.533701,15.656919,address,"Zagrebška cesta 24, 2000 Maribor",46.53438,15.65723,79,
 2274,ECO OIL LJUBLJANA,CELOVŠKA CESTA 206,1000,46.1044913,14.4534852,address,"Celovška cesta 206, 1000 Ljubljana",46.07979,14.48137,3488,
-2275,ECO OIL TURNIŠČE,ULICA ŠTEFANA KOVAČA,9224,46.6209381,16.3199527,reverse,"Ulica Štefana Kovača 43, 9224 Turnišče",46.62096,16.31984,9,missing house number
-2276,ECO OIL SEŽANA,PARTIZANSKA CESTA,6210,45.7047532,13.855647,reverse,"Partizanska cesta 73b, 6210 Sežana",45.70429,13.85573,52,missing house number
+2275,ECO OIL TURNIŠČE,ULICA ŠTEFANA KOVAČA,9224,46.61555,16.32052,reverse,"Ulica Štefana Kovača 6, 9224 Turnišče",46.61607,16.32081,62,missing house number
+2276,ECO OIL SEŽANA,PARTIZANSKA CESTA,6210,45.705166,13.856852,reverse,"Partizanska cesta 71e, 6210 Sežana",45.70469,13.85654,58,missing house number
 2283,BS MOL ŠALOVCI,Šalovci 168,9204,46.821993,16.278851,address,"Šalovci 168, 9204 Šalovci",46.82196,16.28035,114,
 2284,BS MOL HOTIZA,Ložič 1,9220,46.551502,16.344579,address,"Ložič 1, 9220 Lendava - Lendva",46.55125,16.34434,33,
 2285,BS MOL LENART,Kraigherjeva ulica 19,2230,46.579295,15.834392,address,"Kraigherjeva ulica 19, 2230 Lenart v Slov. goricah",46.57906,15.83441,26,
@@ -528,14 +528,14 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 2296,DISCONT OiL - BS Maribor,Tržaška cesta 35,2000,46.529195,15.646512,address,"Tržaška cesta 35, 2000 Maribor",46.53027,15.64656,120,
 2297,Agas Maribor,Perhavčeva ulica 15,2000,46.525107,15.667885,address,"Perhavčeva ulica 15, 2000 Maribor",46.52510,15.66789,1,
 2299,Agas Slovenska Bistrica,Žolgarjeva ulica 25,2310,46.385204,15.576529,reverse,"Ulica Ivana Žolgerja 27, 2310 Slovenska Bistrica",46.38510,15.57674,20,address not found
-2302,LOGO BENCINSKI SERVISI d.o.o. PE BREZOVICA,Tržaška cesta 358,1351,46.026026,14.4284534,address,"Tržaška cesta 358, 1351 Brezovica pri Ljubljani",46.02601,14.42824,17,
-2303,Bencinski servis Tupaliče,Tupaliče 35a,4205,46.2955877,14.4297645,address,"Tupaliče 35a, 4205 Preddvor",46.29559,14.42990,10,
-2304,Bencinski servis Velika Pirešica,Velika Pirešica 60,3310,46.28633117675781,15.176063537597656,address,"Velika Pirešica 60, 3310 Žalec",46.27688,15.18685,1338,
-2305,Bencinski servis Škofja Loka,Grenc 57,4220,46.1730598,14.3212867,address,"Grenc 57, 4220 Škofja Loka",46.17312,14.32114,13,
+2302,LOGO BS - Brezovica,Tržaška cesta 358,1351,46.026026,14.4284534,address,"Tržaška cesta 358, 1351 Brezovica pri Ljubljani",46.02601,14.42824,17,
+2303,LOGO BS - Tupaliče,Tupaliče 35a,4205,46.2955877,14.4297645,address,"Tupaliče 35a, 4205 Preddvor",46.29559,14.42990,10,
+2304,LOGO BS - Pirešica,Velika Pirešica 60,3310,46.28633117675781,15.176063537597656,address,"Velika Pirešica 60, 3310 Žalec",46.27688,15.18685,1338,
+2305,LOGO BS - Škofja Loka,Grenc 57,4220,46.1730598,14.3212867,address,"Grenc 57, 4220 Škofja Loka",46.17312,14.32114,13,
 2306,Bencinski servis Stella,Juršinci 81a,2256,46.4832476,15.965107,address,"Juršinci 81a, 2256 Juršinci",46.48328,15.96514,4,
-2307,Bencinski servis Sodražica,cesta Notranjskega odreda 56,1317,45.76375961303711,14.63137435913086,address,"Cesta Notranjskega odreda 56, 1317 Sodražica",45.76585,14.62834,331,
-2308,Tankomat Grosuplje,Ljubljanska cesta 66,1290,45.96573257446289,14.659423828125,address,"Ljubljanska cesta 66, 1290 Grosuplje",45.96831,14.66071,303,
-2309,Tankomat Sežana,Cesta na Lenivec 32,6210,45.7087287902832,13.8604755401611,address,"Cesta na Lenivec 32, 6210 Sežana",45.70954,13.85854,175,
+2307,LOGO BS - Sodražica,Cesta Notranjskega odreda 56,1317,45.76375961303711,14.63137435913086,address,"Cesta Notranjskega odreda 56, 1317 Sodražica",45.76585,14.62834,331,
+2308,LOGO BS - Grosuplje Tankomat,Ljubljanska cesta 66,1290,45.96573257446289,14.659423828125,address,"Ljubljanska cesta 66, 1290 Grosuplje",45.96831,14.66071,303,
+2309,LOGO BS - Sežana,Cesta na Lenivec 32,6210,45.7087287902832,13.8604755401611,address,"Cesta na Lenivec 32, 6210 Sežana",45.70954,13.85854,175,
 2310,Tankomat Jesenice,Cesta železarjev 8,4270,46.43106460571289,14.07077407836914,address,"Cesta železarjev 8, 4270 Jesenice",46.43148,14.06484,457,
 2311,BS Merkantil KNEŽAK,KNEŽAK 3,6253,45.625625,14.239867,address,"Knežak 3, 6253 Knežak",45.62546,14.23985,18,
 2312,HOJNIK Oil BS Leskovec,Leskovec 15,3000,46.259264,15.310556,reverse,"Zadobrova 59, 3211 Škofja vas",46.25977,15.30940,105,address not found
@@ -546,17 +546,17 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 2317,BS Lemerje,Lemerje 2,9201,46.7094,16.1102,address,"Lemerje 2, 9201 Puconci",46.70930,16.10992,24,
 2318,PRUNK OIL,Mednarodni prehod 1a,5290,45.9207599,13.6284418,address,"Mednarodni prehod 1a, 5290 Šempeter pri Gorici",45.92049,13.62827,33,
 2319,EKSTRA OLJE,Limbuška cesta 2,2341,46.559416,15.597476,address,"Limbuška cesta 2, 2341 Limbuš",46.55931,15.59768,20,
-2320,URMA D.O.O.,DEKANI 076 E,6271,1E-15,-1E-15,address,"Dekani 76e, 6271 Dekani",45.54799,13.81858,5259131,
-2321,Mi oskrba d.o.o.,Hrašče 4c,6230,45.77353972485529,14.16884039205976,address,"Hrašče 4c, 6230 Postojna",45.77354,14.16938,42,
+2320,URMA - BS Dekani,DEKANI 076 E,6271,1E-15,-1E-15,address,"Dekani 76e, 6271 Dekani",45.54799,13.81858,5259131,
+2321,MI Oskrba - BS Postojna,Hrašče 4c,6230,45.77353972485529,14.16884039205976,address,"Hrašče 4c, 6230 Postojna",45.77354,14.16938,42,
 2322,BENCINSKI SERVIS KOVAČIČ,Grm 12,8210,45.89790647835315,15.052119626875369,address,"Grm 12, 8210 Trebnje",45.89788,15.05221,8,
 2323,BS MOL KOPER LUKA,Vojkovo nabrežje 38,6000,45.55757,13.75353,address,"Vojkovo nabrežje / Riva Janko Premrl-Vojko 38, 6000 Koper - Capodistria",45.54882,13.73840,1528,
-2324,LOGO BENCINSKI SERVIS d.o.o.,Ljubljanska cesta 62,1290,45.96802,14.66103,address,"Ljubljanska cesta 62, 1290 Grosuplje",45.96802,14.66102,1,
+2324,LOGO BS - Grosuplje,Ljubljanska cesta 62,1290,45.96802,14.66103,address,"Ljubljanska cesta 62, 1290 Grosuplje",45.96802,14.66102,1,
 2325,"Avtočrpalka Kozina, INA Slovenija",Kolodvorska ulica 18,6240,45.600152572030176,13.932618123578347,address,"Kolodvorska ulica 18, 6240 Kozina",45.59992,13.93291,34,
-2326,Ka olje d.o.o.,ŠKOJELOŠKA CESTA 16,1217,46.1845316,14.47429,reverse,"Torovo 3, 1217 Vodice",46.18387,14.47250,156,address not found
-2327,DISCONT OiL - BS Bezena,Bezena 99,2342,46.5499175582367,15.538353293954877,address,"Bezena 99, 2342 Ruše",46.54974,15.53798,35,
-2328,Tankomat Jesenice,Cesta Železarjev 8,4270,46.43106460571289,14.07077407836914,address,"Cesta železarjev 8, 4270 Jesenice",46.43148,14.06484,457,
-2329,,Sermin 8A,6000,45.552372,13.766288,address,"Sermin / Sermin 8a, 6000 Koper - Capodistria",45.55288,13.76454,147,
-2330,,Plinarniška 1,3000,46.24061,15.2898,address,"Plinarniška ulica 1, 3000 Celje",46.24052,15.28928,41,
+2326,KA OLJE - KALAN,ŠKOJELOŠKA CESTA 16,1217,46.1845316,14.47429,reverse,"Torovo 3, 1217 Vodice",46.18387,14.47250,156,address not found
+2327,DISCONT OiL - BS Bezena,Bezena 99,2342,46.5497928,15.5378715,address,"Bezena 99, 2342 Ruše",46.54974,15.53798,10,
+2328,LOGO BS - Jesenice,Cesta Železarjev 8,4270,46.43106460571289,14.07077407836914,address,"Cesta železarjev 8, 4270 Jesenice",46.43148,14.06484,457,
+2329,LPG - Bertoki,Sermin 8A,6000,45.552372,13.766288,address,"Sermin / Sermin 8a, 6000 Koper - Capodistria",45.55288,13.76454,147,
+2330,LPG - Celje,Plinarniška 1,3000,46.24061,15.2898,address,"Plinarniška ulica 1, 3000 Celje",46.24052,15.28928,41,
 2331,ECO OIL FRAM,TURNERJEVA ULICA,2313,46.451048,15.65166,reverse,"Turnerjeva ulica 39, 2313 Fram",46.45196,15.65232,113,missing house number
 2332,BS MOL RAVNE,Dobja vas 18b,2390,46.544943013174425,14.939777713626901,address,"Dobja vas 18b, 2390 Ravne na Koroškem",46.54478,14.93955,25,
 2333,ENERGETSKI CENTER DOLENJSKE,zwittrova ulica B.H.,8000,45.80982474643234,15.160023593134378,reverse,"Zwittrova ulica 3, 8000 Novo mesto",45.80974,15.15925,61,missing house number
@@ -585,7 +585,7 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 2356,SHELL BENEDIKT,Radgonska cesta 15,2234,46.61058906474378,15.89398684995135,address,"Radgonska cesta 15, 2234 Benedikt",46.61042,15.89389,20,
 2357,SHELL TEPANJE,Tepanje 4b,3210,46.34088409645317,15.469610360423939,address,"Tepanje 4b, 3210 Slovenske Konjice",46.34079,15.46957,11,
 2358,SHELL BREZOVICA,Tržaška cesta 565,1351,46.02261874034981,14.407761204034685,address,"Tržaška cesta 565, 1351 Brezovica pri Ljubljani",46.02251,14.40776,12,
-2359,SHELL MARIBOR V,Maribor Ptujska 2,2000,46.522438503045684,15.679910715884338,reverse,"Ptujska cesta 225, 2000 Maribor",46.52254,15.67965,23,address not found
+2359,MARIBOR PTUJSKA VZHOD,Maribor Ptujska 2,2000,46.522438503045684,15.679910715884338,reverse,"Ptujska cesta 225, 2000 Maribor",46.52254,15.67965,23,address not found
 2360,SHELL LOKEV,Lokev 1a,6219,45.66133077329971,13.919418145832134,address,"Lokev 1a, 6219 Lokev",45.66133,13.91942,0,
 2361,SHELL KOMENDA,Potok pri Komendi 8,1218,46.20581146877878,14.523937545251142,address,"Potok pri Komendi 8, 1218 Komenda",46.20575,14.52395,7,
 2362,SHELL MARIBOR PTUJSKA ZAHOD,Ptujska cesta 104,2000,46.535127602458296,15.661573380820581,address,"Ptujska cesta 104, 2000 Maribor",46.53485,15.66166,32,
@@ -601,4 +601,5 @@ pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_
 2372,SHELL ZG. POLSKAVA,Bukovec 1b,2314,46.43088480445796,15.627126931204163,address,"Bukovec 1b, 2314 Zgornja Polskava",46.43078,15.62703,14,
 2373,BS MOL MURSKA SOBOTA Lendavska,Lendavska 60d,9000,46.66673,16.17698,address,"Lendavska ulica 60d, 9000 Murska Sobota",46.66672,16.17698,1,
 2374,BS MOL LJUTOMER,Kolodvorska 7a,9240,46.5289,16.19006,address,"Kolodvorska ulica 7a, 9240 Ljutomer",46.52882,16.19015,11,
-2378,PETROL ARNOVSKI GOZD,MALA PIREŠICA 23,3301,46.26910159,15.18931474,address,"Mala Pirešica 23, 3301 Petrovče",46.26656,15.18988,286,
+2378,PETROL ARNOVSKI GOZD,MALA PIREŠICA 23,3301,46.26661,15.18996,address,"Mala Pirešica 23, 3301 Petrovče",46.26656,15.18988,8,
+2379,DISCONT OiL - BS Plavje,plavje 35a,6281,45.5762015,13.8032906,address,"Plavje 35a, 6281 Škofije",45.57625,13.80326,6,
