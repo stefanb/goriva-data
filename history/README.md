@@ -14,14 +14,14 @@ Prices are in **EUR per litre** (EUR/kg for CNG/LNG) as reported by the source.
 
 | File | Rows | Description |
 | --- | --- | --- |
-| [`prices/<year>.csv`](prices/) | `ts,station_pk,fuel,price` | **Price change events**, one file per calendar year of `ts`. |
-| [`daily/<year>.csv`](daily/) | `date,station_pk,fuel,price` | **One price per calendar day** (local date), as change events: a row when the daily price differs from the previous day. |
-| [`snapshots.csv`](snapshots.csv) | `ts,commit,count,pages,stations,duplicates,changes` | One row per processed snapshot (git commit): provenance and scrape-quality info. |
-| [`stations.csv`](stations.csv) | `pk,franchise_pk,name,address,zip_code,lat,lng,first_seen,last_seen` | Every station ever seen, with its latest known attributes. |
-| [`stations_geocoded.csv`](stations_geocoded.csv) | `pk,name,address,zip_code,lat,lng,method,gurs_address,gurs_lat,gurs_lng,distance_m,error` | Every station's address checked against the official address register (GURS): official coordinates and the distance to the published ones. Updated by hand, see below. |
-| [`station_franchise.csv`](station_franchise.csv) | `ts,station_pk,franchise_pk` | Events: the station's franchise (brand) as of `ts`; a row is emitted on first sight and on every change. |
-| [`fuels.csv`](fuels.csv) | `pk,code,name,long_name` | Fuel types. `code` is the value used in the `fuel` column of `prices/` and `daily/`. |
-| [`franchises.csv`](franchises.csv) | `pk,name` | Franchises (brands). Includes franchises that no longer exist at the source. |
+| [`prices/<year>.csv`](prices/) | `ts`, `station_pk`, `fuel`, `price` | **Price change events**, one file per calendar year of `ts`. |
+| [`daily/<year>.csv`](daily/) | `date`, `station_pk`, `fuel`, `price` | **One price per calendar day** (local date), as change events: a row when the daily price differs from the previous day. |
+| [`snapshots.csv`](snapshots.csv) | `ts`, `commit`, `count`, `pages`, `stations`, `duplicates`, `changes` | One row per processed snapshot (git commit): provenance and scrape-quality info. |
+| [`stations.csv`](stations.csv) | `pk`, `franchise_pk`, `name`, `address`, `zip_code`, `lat`, `lng`, `first_seen`, `last_seen` | Every station ever seen, with its latest known attributes. |
+| [`stations_geocoded.csv`](stations_geocoded.csv) | `pk`, `name`, `address`, `zip_code`, `lat`, `lng`, `method`, `gurs_address`, `gurs_lat`, `gurs_lng`, `distance_m`, `error` | Every station's address checked against the official address register (GURS): official coordinates and the distance to the published ones. Updated by hand, see below. |
+| [`station_franchise.csv`](station_franchise.csv) | `ts`, `station_pk`, `franchise_pk` | Events: the station's franchise (brand) as of `ts`; a row is emitted on first sight and on every change. |
+| [`fuels.csv`](fuels.csv) | `pk`, `code`, `name`, `long_name` | Fuel types. `code` is the value used in the `fuel` column of `prices/` and `daily/`. |
+| [`franchises.csv`](franchises.csv) | `pk`, `name` | Franchises (brands). Includes franchises that no longer exist at the source. |
 | [`state.json`](state.json) | | Last processed commit; used by the incremental update. |
 
 ### Data model
@@ -182,7 +182,7 @@ official address register (GURS *Register prostorskih enot*, data of
   row instead holds the **nearest** official address to the published
   coordinate, as a suggestion. `distance_m` is then the distance to that
   address, by construction small, and says nothing about the address quality.
-- Only `pk,name,address,zip_code,lat,lng` are copied from `stations.csv`; join on
+- Only `pk`, `name`, `address`, `zip_code`, `lat`, `lng` are copied from `stations.csv`; join on
   `pk` for the rest.
 
 As of 2026-08-27: 549 of 603 stations geocoded by address (79 % within 25 m,
