@@ -5,7 +5,7 @@ The source's addresses and coordinates are not always right (stations with a
 `1E-15` placeholders). [`stations_geocoded.csv`](stations_geocoded.csv)
 checks every row of [`history/stations.csv`](../history/stations.csv) against the
 official address register (GURS *Register prostorskih enot*, data of
-2026-08-23) with the `geocode` CLI:
+2026-12-12) with the `geocode` CLI:
 
 - `method = address`: the address was geocoded; `gurs_address` is the
   normalised official address, `gurs_lat`/`gurs_lng` the official coordinates of
@@ -25,8 +25,8 @@ official address register (GURS *Register prostorskih enot*, data of
 The file is UTF-8 CSV with a header row, `\n` line endings, comma separated,
 minimal quoting.
 
-As of 2026-08-27: 549 of 603 stations geocoded by address (79 % within 25 m,
-median 12 m; 14 stations are more than 500 m off, one has a `1E-15` coordinate),
+As of 2026-12-15: 550 of 604 stations geocoded by address (80 % within 25 m,
+median 12 m; 13 stations are more than 500 m off, one has a `1E-15` coordinate),
 54 by reverse geocoding (21 of them `bš` addresses).
 
 ## Data model
