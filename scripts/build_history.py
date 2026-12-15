@@ -340,8 +340,11 @@ class History:
 
 
 def list_commits(rev_range):
-    """Commits touching data/ in the given range, oldest first, as (sha, ts)."""
-    out = git("log", "--reverse", "--format=%H%x09%ct", rev_range, "--", "data/")
+    """Commits touching data/ in the given range, oldest first, as (sha, ts).
+
+    data/README.md is documentation: a commit that only edits it is not a price snapshot.
+    """
+    out = git("log", "--reverse", "--format=%H%x09%ct", rev_range, "--", "data/", ":(exclude)data/README.md")
     return [(sha, format_ts(ct)) for sha, ct in (line.split("\t") for line in out.splitlines())]
 
 
