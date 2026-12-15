@@ -9,11 +9,11 @@ Stations whose address cannot be geocoded (no house number, "bš", typos) are re
 geocoded instead: the nearest official address to the goriva.si coordinate is
 reported as a suggestion.
 
-Writes history/stations_geocoded.csv and prints a summary. Only the standard library
+Writes geo/stations_geocoded.csv and prints a summary. Only the standard library
 is used, but the `geocode` binary must be in PATH. This script is run by hand; the
 GitHub workflow never calls it (geocode is not installed there).
 
-  check_addresses.py             write history/stations_geocoded.csv
+  check_addresses.py             write geo/stations_geocoded.csv
   check_addresses.py --out X     write somewhere else
   check_addresses.py --top 30    list the 30 largest deviations
 """
@@ -31,8 +31,9 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 HISTORY = REPO / "history"
+GEO = REPO / "geo"
 STATIONS = HISTORY / "stations.csv"
-DEFAULT_OUT = HISTORY / "stations_geocoded.csv"
+DEFAULT_OUT = GEO / "stations_geocoded.csv"
 FIELDS = ["pk", "name", "address", "zip_code", "lat", "lng", "method",
           "gurs_address", "gurs_lat", "gurs_lng", "distance_m", "error"]
 EARTH_RADIUS = 6_371_000  # metres
