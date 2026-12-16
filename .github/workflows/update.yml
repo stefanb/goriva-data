@@ -84,6 +84,15 @@ jobs:
         fi
         git status --short history/
 
+    # Redraw the charts from the updated daily prices. Like the history build, a failure must not
+    # block publishing; the previous charts then simply stay in place.
+    - name: Plot deregulation charts
+      if: github.ref == 'refs/heads/master' && steps.history.outcome == 'success'
+      continue-on-error: true
+      run: |
+        python3 scripts/plot_deregulation.py
+        python3 scripts/plot_deregulation.py --lang sl
+
     - name: Publish history to git
       if: github.ref == 'refs/heads/master' && steps.history.outcome == 'success'
       uses: github-actions-x/commit@v2.9

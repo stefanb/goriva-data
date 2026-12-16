@@ -22,6 +22,7 @@ Prices are in **EUR per litre** (EUR/kg for CNG/LNG) as reported by the source.
 | [`fuels.csv`](fuels.csv) | `pk`, `code`, `name`, `long_name` | Fuel types. `code` is the value used in the `fuel` column of `prices/` and `daily/`. |
 | [`franchises.csv`](franchises.csv) | `pk`, `name` | Franchises (brands). Includes franchises that no longer exist at the source. |
 | [`state.json`](state.json) | | Last processed commit; used by the incremental update. |
+| [`deregulation.svg`](deregulation.svg), [`deregulation-sl.svg`](deregulation-sl.svg) | | Chart of prices by retailer in English and Slovenian, see [below](#deregulation-of-16-december-2026). Drawn from `daily/` by [`scripts/plot_deregulation.py`](../scripts/plot_deregulation.py). |
 
 ### Data model
 
@@ -122,6 +123,10 @@ Use this table when you only need a date, not a time.
   03:00 is before the daytime noise starts (05h+) and exists on both DST
   transition days. See *When do prices change?* below. The exact cutoff barely
   matters (00:00 → 427k rows, 03:00 → 429k, 12:00 → 434k).
+- If the first scrape after a midnight change comes later than 03:00, the change
+  appears one day late. This happened more often in late 2026, e.g. the prices of
+  2026-12-15 were first scraped at 13:42 local time. Use `prices/` to see when a
+  price was first observed.
 - Files are split by the year of `date`; rows are ordered by `date`,
   `station_pk`, `fuel`. The first day with rows is 2020-10-02 (the first
   snapshot was taken on 2020-10-01 after 03:00).
@@ -200,8 +205,53 @@ FROM days JOIN d ON d.date <= day AND (d.until IS NULL OR d.until > day)
 GROUP BY day ORDER BY day;
 ```
 
-Time zone: Slovenian regulated prices change at local midnight on Tuesdays, so
-convert `ts` to `Europe/Ljubljana` before grouping by day (or use `daily/`).
+Time zone: Slovenian regulated prices changed at local midnight on Tuesdays
+(until 2026-12-15), so convert `ts` to `Europe/Ljubljana` before grouping by day
+(or use `daily/`).
+
+## Deregulation of 16 December 2026
+
+Until 2026-12-15 the government capped the prices of 95-octane petrol and diesel
+at stations off motorways. Since 2026-12-16
+[retailers set them freely](https://www.gov.si/teme/cene-naftnih-derivatov/).
+
+![Daily median prices of unleaded 95 and diesel by retailer before and after 16 December 2026](deregulation.svg)
+
+The same chart [in Slovenian](deregulation-sl.svg).
+
+How to read the chart:
+
+- While prices were capped, nearly all stations off motorways charged the same
+  price, so the lines of the retailers lie on top of each other. They split when
+  retailers start to charge different prices.
+- A shaded band appears when stations of the same retailer charge different
+  prices (10th to 90th percentile).
+- The share of stations that charge the most common price covers all retailers,
+  including those with fewer than 20 stations, which have no line of their own.
+  It can dip for a day or two when retailers change their prices on different
+  days.
+- Motorway stations are shown for comparison. Their prices have not been capped
+  since 2026-03-20. The source does not mark them, so the script recognises the 56
+  stations by their prices between April and December 2026.
+
+The chart does not show what caused a price change. Two taxes changed at the same
+time: the full CO₂ levy
+[returned on 15 December](https://www.gov.si/teme/cene-naftnih-derivatov/), and
+the energy efficiency contribution of about 1 cent per litre
+[on 16 December](https://ljnovice.si/2026/12/14/naftni-derivati-cene-se-bodo-prosto-oblikovale-in-prilagajale-trznim-razmeram/).
+The last capped prices, 1.523 EUR for petrol and 1.669 EUR for diesel, applied on
+15 December but were scraped after 03:00, so `daily/` and the chart show them from
+16 December. Shell is the exception: its new prices, 1.544 EUR and 1.689 EUR, were
+already in the scrape at 00:12 on 16 December, so its line skips the last capped
+price. Changes scraped later that day, such as those of Petrol and MOL & INA, count
+from 17 December.
+
+The script can draw earlier events too, for example the deregulation of
+2020-10-01, the day this data set begins:
+
+```
+python3 scripts/plot_deregulation.py --event 2020-10-01 --to 2020-11-16 --out october-2020.svg
+```
 
 ## When do prices change?
 
@@ -286,6 +336,8 @@ python3 scripts/build_history.py --rebuild   # from scratch, needs a full clone 
 python3 scripts/build_history.py             # incremental, run by the workflow
 python3 scripts/build_history.py --verify    # rebuild into a temp dir and compare
 python3 scripts/analyze_hours.py             # hour-of-day statistics (read-only, ~15 s)
+python3 scripts/plot_deregulation.py         # redraw deregulation.svg, run by the workflow
+python3 scripts/plot_deregulation.py --lang sl  # the same for deregulation-sl.svg
 ```
 
 Source: [goriva.si](https://goriva.si) (Ministry of the Economy, Tourism and
