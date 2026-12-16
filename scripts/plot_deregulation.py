@@ -24,6 +24,7 @@ import sys
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
+from statistics import median
 from xml.sax.saxutils import escape
 
 from build_history import HISTORY, local_date
@@ -216,12 +217,12 @@ def summarise(data, fuel, first, last):
         groups = defaultdict(list)
         for station, price in prices.items():
             groups["motorway" if station in motorway else data.retailer(station, day)].append(price)
-        free = sorted(groups.pop("motorway", []))
+        free = groups.pop("motorway", [])
         if free:
-            on_motorway[day] = percentile(free, 0.5)
+            on_motorway[day] = median(free)
         for retailer, values in groups.items():
             values.sort()
-            retailers[retailer][day] = (*(percentile(values, q) for q in (0.1, 0.5, 0.9)), len(values))
+            retailers[retailer][day] = (percentile(values, 0.1), median(values), percentile(values, 0.9), len(values))
         everyone = [price for values in groups.values() for price in values]
         price, stations = most_common(everyone)
         common[day] = (stations / len(everyone), price)
@@ -318,6 +319,8 @@ def event_notes(data, lang, fuel, retailers, common, event):
 def draw_prices(canvas, data, top, retailers, motorway, event, notes):
     values = [v for rows in retailers.values() for row in rows.values() for v in row[:3]] + list(motorway.values())
     low, high = min(values), max(values)
+    if low == high:  # a short period with a single price everywhere
+        low, high = low - 0.01, high + 0.01
     step = next(s for s in (0.01, 0.02, 0.05, 0.1, 0.2, 0.5) if (high - low) / s <= 7)
     bottom, headroom = top + PRICE_HEIGHT, 24 + 14 * len(notes)  # headroom holds the label of the event
 
@@ -451,7 +454,7 @@ def main():
     if first < data.first:
         first = min(data.first, args.event) - timedelta(days=1)
     last = args.last or max(data.through, args.event + WINDOW)
-    if not first <= args.event <= last or first > data.through:
+    if not first <= args.event <= last or first > data.through or last < data.first:
         parser.error("the event must lie in the period shown, and the period must contain data")
 
     summaries = {fuel: summarise(data, fuel, first, last) for fuel in FUELS}
