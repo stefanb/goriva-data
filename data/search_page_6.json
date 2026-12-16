@@ -1,32 +1,8 @@
 {
-  "count": 549,
+  "count": 547,
   "next": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=7&position=&radius=",
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=5&position=&radius=",
   "results": [
-    {
-      "pk": 1556,
-      "franchise": 2,
-      "name": "BS MOL LOGATEC",
-      "address": "TRŽAŠKA 74A",
-      "lat": 45.9166669,
-      "lng": 14.218824,
-      "prices": {
-        "95": 1.532,
-        "dizel": 1.678,
-        "98": null,
-        "100": 1.863,
-        "dizel-premium": 2.12,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n05:00-23:00\n\nNedelja, Praznik\n08:00-20:00\n",
-      "zip_code": "1370"
-    },
     {
       "pk": 1557,
       "franchise": 2,
@@ -602,6 +578,30 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-21:00\n\nSobota\n07:00-21:00\n\nNedelja, Praznik\n08:00-19:00\n",
       "zip_code": "2000"
+    },
+    {
+      "pk": 1928,
+      "franchise": 1,
+      "name": "PETROL SOLKAN",
+      "address": "CESTA IX. KORPUSA 67",
+      "lat": 45.96778633,
+      "lng": 13.64164681,
+      "prices": {
+        "95": 1.532,
+        "dizel": 1.678,
+        "98": null,
+        "100": 1.844,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.301,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-20:00\n\nSobota\n07:00-20:00\n\nNedelja, Praznik\n08:00-20:00\n",
+      "zip_code": "5250"
     }
   ],
   "position": null

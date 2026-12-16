@@ -1,32 +1,8 @@
 {
-  "count": 549,
+  "count": 547,
   "next": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=20&position=&radius=",
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=18&position=&radius=",
   "results": [
-    {
-      "pk": 2354,
-      "franchise": 5,
-      "name": "SHELL CELJE AERO",
-      "address": "Dečkova cesta 39",
-      "lat": 46.24061678625168,
-      "lng": 15.256515119602888,
-      "prices": {
-        "95": 1.544,
-        "dizel": 1.689,
-        "98": null,
-        "100": 1.889,
-        "dizel-premium": 2.139,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "",
-      "zip_code": "3000"
-    },
     {
       "pk": 2355,
       "franchise": 5,
@@ -602,6 +578,30 @@
       "direction": "Grosuplje",
       "open_hours": "00:00-23:59\n",
       "zip_code": "1290"
+    },
+    {
+      "pk": 823,
+      "franchise": 2,
+      "name": "BS MOL LOPATA JUG",
+      "address": "Lopata 80",
+      "lat": 46.261718,
+      "lng": 15.22071,
+      "prices": {
+        "95": 1.672,
+        "dizel": 1.818,
+        "98": null,
+        "100": 2.003,
+        "dizel-premium": 2.269,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "Maribor",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "3000"
     }
   ],
   "position": null
