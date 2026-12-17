@@ -4,54 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=21&position=&radius=",
   "results": [
     {
-      "pk": 788,
-      "franchise": 2,
-      "name": "BS MOL TRUCK VRTOJBA",
-      "address": "Polje 10",
-      "lat": 45.92082361,
-      "lng": 13.63360622,
-      "prices": {
-        "95": null,
-        "dizel": 1.678,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "00:00-23:59\n",
-      "zip_code": "5290"
-    },
-    {
-      "pk": 1968,
-      "franchise": 1,
-      "name": "PETROL DOBROVNIK",
-      "address": "DOBROVNIK 4A",
-      "lat": 46.65099893,
-      "lng": 16.35338368,
-      "prices": {
-        "95": null,
-        "dizel": null,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Začasno zaprto do 30. december 2026",
-      "zip_code": "9223"
-    },
-    {
       "pk": 2012,
       "franchise": 1,
       "name": "PETROL HAJDOŠE",
@@ -268,6 +220,30 @@
       "zip_code": "1290"
     },
     {
+      "pk": 2309,
+      "franchise": 19,
+      "name": "LOGO BS - Sežana",
+      "address": "Cesta na Lenivec 32",
+      "lat": 45.7087287902832,
+      "lng": 13.8604755401611,
+      "prices": {
+        "95": null,
+        "dizel": 1.669,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "neprenehoma 24/7",
+      "zip_code": "6210"
+    },
+    {
       "pk": 2311,
       "franchise": 18,
       "name": "BS Merkantil KNEŽAK",
@@ -396,7 +372,7 @@
       "lng": 15.052119626875369,
       "prices": {
         "95": null,
-        "dizel": 1.669,
+        "dizel": 1.678,
         "98": null,
         "100": null,
         "dizel-premium": null,
@@ -420,12 +396,12 @@
       "lng": 14.47429,
       "prices": {
         "95": null,
-        "dizel": 1.668,
+        "dizel": 1.678,
         "98": null,
         "100": null,
         "dizel-premium": null,
         "avtoplin-lpg": null,
-        "KOEL": 1.291,
+        "KOEL": 1.301,
         "hvo": null,
         "cng": null,
         "lng": null
@@ -434,6 +410,30 @@
       "direction": "",
       "open_hours": "pon-pet. 6.00-16.00h\r\nsob 6.00-12.00h\r\nned in prazniki zaprto",
       "zip_code": "1217"
+    },
+    {
+      "pk": 2328,
+      "franchise": 19,
+      "name": "LOGO BS - Jesenice",
+      "address": "Cesta Železarjev 8",
+      "lat": 46.43106460571289,
+      "lng": 14.07077407836914,
+      "prices": {
+        "95": null,
+        "dizel": 1.669,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "neprenehoma 24/7",
+      "zip_code": "4270"
     },
     {
       "pk": 2329,
