@@ -44,7 +44,7 @@ jobs:
 
     # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it.
     # Full history is needed so the history build can read the snapshots since the last run.
-    - uses: actions/checkout@v7
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         fetch-depth: 0
         # Keeps the token available to the git push commands in the steps below
@@ -90,8 +90,10 @@ jobs:
       id: history
       if: github.ref == 'refs/heads/master'
       continue-on-error: true
+      env:
+        REBUILD_HISTORY: ${{ github.event.inputs.rebuild_history }}
       run: |
-        if [ "${{ github.event.inputs.rebuild_history }}" = "true" ]; then
+        if [ "${REBUILD_HISTORY}" = "true" ]; then
           python3 scripts/build_history.py --rebuild
         else
           python3 scripts/build_history.py
