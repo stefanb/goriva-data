@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=17&position=&radius=",
   "results": [
     {
+      "pk": 2374,
+      "franchise": 2,
+      "name": "BS MOL LJUTOMER",
+      "address": "Kolodvorska 7a",
+      "lat": 46.5289,
+      "lng": 16.19006,
+      "prices": {
+        "95": 1.532,
+        "dizel": 1.678,
+        "98": null,
+        "100": 1.863,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.301,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-22:00\n\nNedelja, Praznik\n07:00-21:00\n",
+      "zip_code": "9240"
+    },
+    {
       "pk": 2378,
       "franchise": 1,
       "name": "PETROL ARNOVSKI GOZD",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "",
       "zip_code": "6230"
-    },
-    {
-      "pk": 2356,
-      "franchise": 5,
-      "name": "SHELL BENEDIKT",
-      "address": "Radgonska cesta 15",
-      "lat": 46.61058906474378,
-      "lng": 15.89398684995135,
-      "prices": {
-        "95": 1.544,
-        "dizel": 1.689,
-        "98": null,
-        "100": 1.889,
-        "dizel-premium": 0.001,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "",
-      "zip_code": "2234"
     }
   ],
   "position": null

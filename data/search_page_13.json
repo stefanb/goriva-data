@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=12&position=&radius=",
   "results": [
     {
+      "pk": 2119,
+      "franchise": 1,
+      "name": "PETROL GROSUPLJE",
+      "address": "LJUBLJANSKA CESTA 16A",
+      "lat": 45.958264,
+      "lng": 14.657955,
+      "prices": {
+        "95": 1.532,
+        "dizel": 1.678,
+        "98": null,
+        "100": 1.844,
+        "dizel-premium": null,
+        "avtoplin-lpg": 0.995,
+        "KOEL": 1.301,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-22:00\n\nSobota\n06:00-22:00\n\nNedelja, Praznik\n07:00-21:00\n",
+      "zip_code": "1290"
+    },
+    {
       "pk": 2121,
       "franchise": 1,
       "name": "PETROL KAMNIK - PEROVO",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-19:00\n\nSobota\n07:00-12:00, 12:30-15:00\n\nNedelja, Praznik\n08:00-11:30\n",
       "zip_code": "8340"
-    },
-    {
-      "pk": 2147,
-      "franchise": 1,
-      "name": "PETROL TREBNJE - POD GRADOM",
-      "address": "CESTA VILME BUKOVEC 2",
-      "lat": 45.90473997,
-      "lng": 15.00357364,
-      "prices": {
-        "95": 1.532,
-        "dizel": 1.678,
-        "98": null,
-        "100": 1.844,
-        "dizel-premium": 2.122,
-        "avtoplin-lpg": 0.995,
-        "KOEL": 1.301,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n00:00-06:00, 06:00-22:00, 22:00-00:00\n\nSobota\n00:00-06:00, 06:00-22:00, 22:00-00:00\n\nNedelja, Praznik\n00:00-06:00, 06:00-22:00, 22:00-00:00\n",
-      "zip_code": "8210"
     }
   ],
   "position": null

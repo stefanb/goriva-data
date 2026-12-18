@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=20&position=&radius=",
   "results": [
     {
+      "pk": 2009,
+      "franchise": 1,
+      "name": "PETROL KOZINA AC - VZHOD",
+      "address": "BAZOVIŠKA CESTA 23A",
+      "lat": 45.60515,
+      "lng": 13.928699,
+      "prices": {
+        "95": 1.77,
+        "dizel": 1.887,
+        "98": null,
+        "100": 2.065,
+        "dizel-premium": 2.344,
+        "avtoplin-lpg": 1.055,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "Koper -> Ljubljana",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "6240"
+    },
+    {
       "pk": 2027,
       "franchise": 1,
       "name": "PETROL PINCE AC - JUG",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "00:00-23:59\n",
       "zip_code": "5290"
-    },
-    {
-      "pk": 1968,
-      "franchise": 1,
-      "name": "PETROL DOBROVNIK",
-      "address": "DOBROVNIK 4A",
-      "lat": 46.65099893,
-      "lng": 16.35338368,
-      "prices": {
-        "95": null,
-        "dizel": null,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Začasno zaprto do 31. december 2026",
-      "zip_code": "9223"
     }
   ],
   "position": null

@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=19&position=&radius=",
   "results": [
     {
+      "pk": 837,
+      "franchise": 2,
+      "name": "BS MOL OBREŽJE JUG",
+      "address": "Jesenice 36a",
+      "lat": 45.854884,
+      "lng": 15.684443,
+      "prices": {
+        "95": 1.742,
+        "dizel": 1.888,
+        "98": null,
+        "100": 2.073,
+        "dizel-premium": 2.339,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "Zagreb",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "8261"
+    },
+    {
       "pk": 844,
       "franchise": 2,
       "name": "BS MOL RADOVLJICA JUG",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "00:00-23:59\n",
       "zip_code": "5261"
-    },
-    {
-      "pk": 2009,
-      "franchise": 1,
-      "name": "PETROL KOZINA AC - VZHOD",
-      "address": "BAZOVIŠKA CESTA 23A",
-      "lat": 45.60515,
-      "lng": 13.928699,
-      "prices": {
-        "95": 1.77,
-        "dizel": 1.887,
-        "98": null,
-        "100": 2.065,
-        "dizel-premium": 2.344,
-        "avtoplin-lpg": 1.055,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "Koper -> Ljubljana",
-      "open_hours": "00:00-23:59\n",
-      "zip_code": "6240"
     }
   ],
   "position": null
