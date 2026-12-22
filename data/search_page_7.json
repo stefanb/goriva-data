@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=6&position=&radius=",
   "results": [
     {
+      "pk": 2049,
+      "franchise": 1,
+      "name": "PETROL LJUBLJANA - ŠMARTINSKA 150",
+      "address": "ŠMARTINSKA CESTA 150",
+      "lat": 46.06921194,
+      "lng": 14.54248084,
+      "prices": {
+        "95": 1.53,
+        "dizel": 1.657,
+        "98": null,
+        "100": 1.852,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.28,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "06:00-22:00\n",
+      "zip_code": "1000"
+    },
+    {
       "pk": 2050,
       "franchise": 1,
       "name": "PETROL LJUBLJANA - CELOVŠKA 148",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "09:00-12:30, 13:00-17:00\n",
       "zip_code": "4206"
-    },
-    {
-      "pk": 2076,
-      "franchise": 1,
-      "name": "PETROL ŽELEZNIKI",
-      "address": "ČEŠNJICA 55",
-      "lat": 46.22626724,
-      "lng": 14.17252414,
-      "prices": {
-        "95": 1.53,
-        "dizel": 1.657,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.28,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-19:00\n\nSobota\n06:00-19:00\n\nNedelja, Praznik\n07:00-12:15, 13:00-19:00\n",
-      "zip_code": "4228"
     }
   ],
   "position": null

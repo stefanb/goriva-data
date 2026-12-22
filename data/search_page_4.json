@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=3&position=&radius=",
   "results": [
     {
+      "pk": 1957,
+      "franchise": 1,
+      "name": "PETROL KOBARID",
+      "address": "GORIŠKA CESTA 8",
+      "lat": 46.2417162,
+      "lng": 13.58250354,
+      "prices": {
+        "95": 1.53,
+        "dizel": 1.657,
+        "98": null,
+        "100": 1.852,
+        "dizel-premium": null,
+        "avtoplin-lpg": 0.995,
+        "KOEL": 1.28,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n00:00-06:00, 06:00-21:00, 21:00-00:00\n\nSobota\n00:00-07:00, 07:00-21:00, 21:00-00:00\n\nNedelja, Praznik\n00:00-08:00, 08:00-21:00, 21:00-00:00\n",
+      "zip_code": "5222"
+    },
+    {
       "pk": 1958,
       "franchise": 1,
       "name": "PETROL KANAL OB SOČI",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-19:00\n\nSobota\n08:00-19:00\n\nNedelja, Praznik\n08:00-15:00\n",
       "zip_code": "5261"
-    },
-    {
-      "pk": 1986,
-      "franchise": 1,
-      "name": "PETROL BOVEC",
-      "address": "DVOR 44",
-      "lat": 46.33279417,
-      "lng": 13.54135681,
-      "prices": {
-        "95": 1.53,
-        "dizel": 1.657,
-        "98": null,
-        "100": 1.852,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.28,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n07:00-18:00\n\nSobota\n07:00-18:00\n\nNedelja, Praznik\n08:00-18:00\n",
-      "zip_code": "5230"
     }
   ],
   "position": null
