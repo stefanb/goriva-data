@@ -1,5 +1,5 @@
 {
-  "count": 547,
+  "count": 548,
   "results": [
     {
       "pk": 769,
@@ -9129,20 +9129,20 @@
       "lat": 46.23718054,
       "lng": 15.25657342,
       "prices": {
-        "95": null,
-        "dizel": null,
+        "95": 1.53,
+        "dizel": 1.657,
         "98": null,
-        "100": null,
+        "100": 1.852,
         "dizel-premium": null,
         "avtoplin-lpg": null,
-        "KOEL": null,
+        "KOEL": 1.28,
         "hvo": null,
         "cng": null,
         "lng": null
       },
       "distance": null,
       "direction": "",
-      "open_hours": "Začasno zaprto do 05. januar 2027",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-20:00\n\nSobota\n06:00-20:00\n\nNedelja, Praznik\n08:00-20:00\n",
       "zip_code": "3000"
     },
     {
@@ -13128,6 +13128,30 @@
       "direction": "",
       "open_hours": "Odpiralni čas: \r\nPONEDELJEK - NEDELJA: 06:00 - 22:00",
       "zip_code": "6281"
+    },
+    {
+      "pk": 2380,
+      "franchise": 34,
+      "name": "ADAM DIESEL",
+      "address": "ARJA VAS 44",
+      "lat": 46.268328,
+      "lng": 15.183111,
+      "prices": {
+        "95": null,
+        "dizel": 1.657,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "ŽALEC - MARIBOR",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "3310"
     }
   ]
 }

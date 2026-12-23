@@ -1,8 +1,32 @@
 {
-  "count": 547,
+  "count": 548,
   "next": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=19&position=&radius=",
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=17&position=&radius=",
   "results": [
+    {
+      "pk": 2323,
+      "franchise": 2,
+      "name": "BS MOL KOPER LUKA",
+      "address": "Vojkovo nabrežje 38",
+      "lat": 45.55757,
+      "lng": 13.75353,
+      "prices": {
+        "95": 1.532,
+        "dizel": 1.657,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "Koper",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-21:00\n\nSobota, Nedelja, Praznik\n06:00-14:00\n",
+      "zip_code": "6000"
+    },
     {
       "pk": 2332,
       "franchise": 2,
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "",
       "zip_code": "3210"
-    },
-    {
-      "pk": 2358,
-      "franchise": 5,
-      "name": "SHELL BREZOVICA",
-      "address": "Tržaška cesta 565",
-      "lat": 46.02261874034981,
-      "lng": 14.407761204034685,
-      "prices": {
-        "95": 1.542,
-        "dizel": 1.666,
-        "98": null,
-        "100": 1.879,
-        "dizel-premium": 2.119,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "",
-      "zip_code": "1351"
     }
   ],
   "position": null

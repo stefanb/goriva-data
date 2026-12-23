@@ -11798,15 +11798,15 @@
         "name": "PETROL CELJE - LANOVŽ",
         "address": "IPAVČEVA ULICA 19",
         "zip_code": "3000",
-        "open_hours": "Začasno zaprto do 05. januar 2027",
+        "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-20:00\n\nSobota\n06:00-20:00\n\nNedelja, Praznik\n08:00-20:00\n",
         "direction": "",
-        "price_95": null,
-        "price_dizel": null,
+        "price_95": 1.53,
+        "price_dizel": 1.657,
         "price_98": null,
-        "price_100": null,
+        "price_100": 1.852,
         "price_dizel-premium": null,
         "price_avtoplin-lpg": null,
-        "price_KOEL": null,
+        "price_KOEL": 1.28,
         "price_hvo": null,
         "price_cng": null,
         "price_lng": null
@@ -16952,6 +16952,37 @@
         "price_100": null,
         "price_dizel-premium": null,
         "price_avtoplin-lpg": 0.899,
+        "price_KOEL": null,
+        "price_hvo": null,
+        "price_cng": null,
+        "price_lng": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2380,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.183111,
+          46.268328
+        ]
+      },
+      "properties": {
+        "pk": 2380,
+        "franchise": 34,
+        "franchise_name": "ADAM DIESEL d.o.o.",
+        "name": "ADAM DIESEL",
+        "address": "ARJA VAS 44",
+        "zip_code": "3310",
+        "open_hours": "00:00-23:59\n",
+        "direction": "ŽALEC - MARIBOR",
+        "price_95": null,
+        "price_dizel": 1.657,
+        "price_98": null,
+        "price_100": null,
+        "price_dizel-premium": null,
+        "price_avtoplin-lpg": null,
         "price_KOEL": null,
         "price_hvo": null,
         "price_cng": null,

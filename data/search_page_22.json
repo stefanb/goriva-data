@@ -1,8 +1,32 @@
 {
-  "count": 547,
+  "count": 548,
   "next": null,
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=21&position=&radius=",
   "results": [
+    {
+      "pk": 786,
+      "franchise": 2,
+      "name": "BS MOL TRUCK MARIBOR",
+      "address": "Tržaška c. 53a",
+      "lat": 46.52543955,
+      "lng": 15.65123783,
+      "prices": {
+        "95": null,
+        "dizel": 1.657,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "2000"
+    },
     {
       "pk": 788,
       "franchise": 2,
@@ -98,30 +122,6 @@
       "direction": "",
       "open_hours": "Začasno zaprto do 05. januar 2027",
       "zip_code": "1373"
-    },
-    {
-      "pk": 2190,
-      "franchise": 1,
-      "name": "PETROL CELJE - LANOVŽ",
-      "address": "IPAVČEVA ULICA 19",
-      "lat": 46.23718054,
-      "lng": 15.25657342,
-      "prices": {
-        "95": null,
-        "dizel": null,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Začasno zaprto do 05. januar 2027",
-      "zip_code": "3000"
     },
     {
       "pk": 2273,
@@ -530,6 +530,30 @@
       "direction": "",
       "open_hours": "PONEDELJEK- PETEK 7:00-17:00\r\nSOBOTA: 7:30-12:00\r\nNEDELJA& PRAZNIKI: ZAPRTO",
       "zip_code": "8000"
+    },
+    {
+      "pk": 2380,
+      "franchise": 34,
+      "name": "ADAM DIESEL",
+      "address": "ARJA VAS 44",
+      "lat": 46.268328,
+      "lng": 15.183111,
+      "prices": {
+        "95": null,
+        "dizel": 1.657,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "ŽALEC - MARIBOR",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "3310"
     }
   ],
   "position": null

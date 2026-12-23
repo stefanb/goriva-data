@@ -1,8 +1,32 @@
 {
-  "count": 547,
+  "count": 548,
   "next": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=20&position=&radius=",
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=18&position=&radius=",
   "results": [
+    {
+      "pk": 2358,
+      "franchise": 5,
+      "name": "SHELL BREZOVICA",
+      "address": "Tržaška cesta 565",
+      "lat": 46.02261874034981,
+      "lng": 14.407761204034685,
+      "prices": {
+        "95": 1.542,
+        "dizel": 1.666,
+        "98": null,
+        "100": 1.879,
+        "dizel-premium": 2.119,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "",
+      "zip_code": "1351"
+    },
     {
       "pk": 2359,
       "franchise": 5,
@@ -578,30 +602,6 @@
       "direction": "Grosuplje",
       "open_hours": "00:00-23:59\n",
       "zip_code": "1290"
-    },
-    {
-      "pk": 823,
-      "franchise": 2,
-      "name": "BS MOL LOPATA JUG",
-      "address": "Lopata 80",
-      "lat": 46.261718,
-      "lng": 15.22071,
-      "prices": {
-        "95": 1.672,
-        "dizel": 1.797,
-        "98": null,
-        "100": 2.003,
-        "dizel-premium": 2.269,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "Maribor",
-      "open_hours": "00:00-23:59\n",
-      "zip_code": "3000"
     }
   ],
   "position": null

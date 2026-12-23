@@ -1,8 +1,32 @@
 {
-  "count": 547,
+  "count": 548,
   "next": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=21&position=&radius=",
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=19&position=&radius=",
   "results": [
+    {
+      "pk": 823,
+      "franchise": 2,
+      "name": "BS MOL LOPATA JUG",
+      "address": "Lopata 80",
+      "lat": 46.261718,
+      "lng": 15.22071,
+      "prices": {
+        "95": 1.672,
+        "dizel": 1.797,
+        "98": null,
+        "100": 2.003,
+        "dizel-premium": 2.269,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "Maribor",
+      "open_hours": "00:00-23:59\n",
+      "zip_code": "3000"
+    },
     {
       "pk": 828,
       "franchise": 2,
@@ -576,30 +600,6 @@
       },
       "distance": null,
       "direction": "Fernetiči -> Ljublj",
-      "open_hours": "00:00-23:59\n",
-      "zip_code": "6210"
-    },
-    {
-      "pk": 2031,
-      "franchise": 1,
-      "name": "PETROL POVIR AC - SEVER",
-      "address": "POVIR 96",
-      "lat": 45.703632,
-      "lng": 13.941688,
-      "prices": {
-        "95": 1.689,
-        "dizel": 1.785,
-        "98": null,
-        "100": 1.973,
-        "dizel-premium": null,
-        "avtoplin-lpg": 1.045,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
       "open_hours": "00:00-23:59\n",
       "zip_code": "6210"
     }
