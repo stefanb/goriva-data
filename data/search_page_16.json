@@ -4,6 +4,54 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=15&position=&radius=",
   "results": [
     {
+      "pk": 862,
+      "franchise": 2,
+      "name": "BS MOL ŠENTJUR",
+      "address": "Ljubljanska c. 20a",
+      "lat": 46.214942,
+      "lng": 15.38352,
+      "prices": {
+        "95": 1.532,
+        "dizel": 1.657,
+        "98": null,
+        "100": 1.863,
+        "dizel-premium": 2.129,
+        "avtoplin-lpg": null,
+        "KOEL": 1.279,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-22:00\n\nNedelja, Praznik\n07:00-21:00\n",
+      "zip_code": "3230"
+    },
+    {
+      "pk": 863,
+      "franchise": 2,
+      "name": "BS MOL ŠKOFIJE VZHOD",
+      "address": "Sp.Škofije 260",
+      "lat": 45.580603,
+      "lng": 13.797535,
+      "prices": {
+        "95": 1.532,
+        "dizel": 1.657,
+        "98": null,
+        "100": 1.913,
+        "dizel-premium": null,
+        "avtoplin-lpg": 0.993,
+        "KOEL": 1.279,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "Trst",
+      "open_hours": "Januar / Februar / Marec / April / Maj / Junij / September / Oktober / November / December\nPonedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-21:00\n\nJanuar / Februar / Marec / April / Maj / Junij / September / Oktober / November / December\nNedelja, Praznik\n07:00-21:00\n\nJulij / Avgust\nPonedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-22:00\n\nJulij / Avgust\nNedelja, Praznik\n07:00-22:00\n",
+      "zip_code": "6281"
+    },
+    {
       "pk": 864,
       "franchise": 2,
       "name": "BS MOL ŠKOFIJE ZAHOD",
@@ -554,54 +602,6 @@
       "direction": "",
       "open_hours": "Nedelja, Praznik\n08:00-20:00\n",
       "zip_code": ""
-    },
-    {
-      "pk": 1571,
-      "franchise": 2,
-      "name": "BS MOL DRAMLJE",
-      "address": "LAZE PRI DRAMLJAH 6B",
-      "lat": 46.260293,
-      "lng": 15.3918165,
-      "prices": {
-        "95": 1.532,
-        "dizel": 1.657,
-        "98": null,
-        "100": 1.863,
-        "dizel-premium": 2.129,
-        "avtoplin-lpg": 0.993,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n05:00-22:00\n\nNedelja, Praznik\n08:00-22:00\n",
-      "zip_code": "3222"
-    },
-    {
-      "pk": 1572,
-      "franchise": 2,
-      "name": "BS MOL MESTINJE",
-      "address": "MESTINJE 2A",
-      "lat": 46.2343558,
-      "lng": 15.5634657,
-      "prices": {
-        "95": 1.532,
-        "dizel": 1.657,
-        "98": null,
-        "100": 1.863,
-        "dizel-premium": 2.129,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-22:00\n\nNedelja, Praznik\n08:00-20:00\n",
-      "zip_code": "3241"
     }
   ],
   "position": null
