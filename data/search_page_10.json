@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=9&position=&radius=",
   "results": [
     {
+      "pk": 2135,
+      "franchise": 1,
+      "name": "PETROL LJUBLJANA - KAJUHOVA",
+      "address": "KAJUHOVA ULICA 32S",
+      "lat": 46.061482,
+      "lng": 14.538136,
+      "prices": {
+        "95": 1.53,
+        "dizel": 1.657,
+        "98": null,
+        "100": 1.852,
+        "dizel-premium": null,
+        "avtoplin-lpg": 0.995,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-22:00\n\nSobota\n06:00-22:00\n\nNedelja, Praznik\n08:00-15:00\n",
+      "zip_code": "1000"
+    },
+    {
       "pk": 2136,
       "franchise": 1,
       "name": "PETROL GORENJA VAS",
@@ -578,30 +602,6 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-20:00\n\nSobota\n06:00-11:30, 12:00-15:00\n\nNedelja, Praznik\n07:00-08:00, 08:30-12:00\n",
       "zip_code": "8275"
-    },
-    {
-      "pk": 2161,
-      "franchise": 1,
-      "name": "PETROL METLIKA - CESTA XV BRIGADE SEVER",
-      "address": "CESTA XV. BRIGADE 34",
-      "lat": 45.65043013,
-      "lng": 15.30556866,
-      "prices": {
-        "95": 1.53,
-        "dizel": 1.657,
-        "98": null,
-        "100": 1.852,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.28,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "06:00-22:00\n",
-      "zip_code": "8330"
     }
   ],
   "position": null

@@ -4,6 +4,30 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=16&position=&radius=",
   "results": [
     {
+      "pk": 1567,
+      "franchise": 2,
+      "name": "BS MOL SELNICA OB DRAVI",
+      "address": "MARIBORSKA CESTA 10 C",
+      "lat": 46.5523428,
+      "lng": 15.4977882,
+      "prices": {
+        "95": 1.532,
+        "dizel": 1.657,
+        "98": null,
+        "100": 1.863,
+        "dizel-premium": 2.129,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Nedelja, Praznik\n08:00-20:00\n",
+      "zip_code": ""
+    },
+    {
       "pk": 1571,
       "franchise": 2,
       "name": "BS MOL DRAMLJE",
@@ -578,30 +602,6 @@
       "direction": "Koper",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-21:00\n\nSobota, Nedelja, Praznik\n06:00-14:00\n",
       "zip_code": "6000"
-    },
-    {
-      "pk": 2332,
-      "franchise": 2,
-      "name": "BS MOL RAVNE",
-      "address": "Dobja vas 18b",
-      "lat": 46.544943013174425,
-      "lng": 14.939777713626901,
-      "prices": {
-        "95": 1.532,
-        "dizel": 1.657,
-        "98": null,
-        "100": 1.863,
-        "dizel-premium": 2.129,
-        "avtoplin-lpg": 0.993,
-        "KOEL": 1.279,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n05:00-22:00\n\nSobota\n06:00-22:00\n\nNedelja, Praznik\n07:00-22:00\n",
-      "zip_code": "2390"
     }
   ],
   "position": null
