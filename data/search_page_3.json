@@ -4,30 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=2&position=&radius=",
   "results": [
     {
-      "pk": 1924,
-      "franchise": 1,
-      "name": "PETROL MARIBOR - PTUJSKA 136",
-      "address": "PTUJSKA CESTA 136",
-      "lat": 46.53249876,
-      "lng": 15.66655604,
-      "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.301,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-19:00\n\nSobota\n08:00-18:00\n",
-      "zip_code": "2000"
-    },
-    {
       "pk": 1925,
       "franchise": 1,
       "name": "PETROL MARIBOR - VALVASORJEVA",
@@ -602,6 +578,30 @@
       "direction": "",
       "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n05:30-21:00\n\nSobota\n06:00-21:00\n\nNedelja, Praznik\n07:00-21:00\n",
       "zip_code": "5280"
+    },
+    {
+      "pk": 1951,
+      "franchise": 1,
+      "name": "PETROL LENART",
+      "address": "KRAIGHERJEVA ULICA 40",
+      "lat": 46.58401138,
+      "lng": 15.84030408,
+      "prices": {
+        "95": 1.552,
+        "dizel": 1.678,
+        "98": null,
+        "100": 1.873,
+        "dizel-premium": null,
+        "avtoplin-lpg": 0.995,
+        "KOEL": 1.301,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n00:00-06:00, 06:00-21:00, 21:00-00:00\n\nSobota\n00:00-06:00, 06:00-21:00, 21:00-00:00\n\nNedelja, Praznik\n00:00-06:00, 08:00-21:00, 21:00-00:00\n",
+      "zip_code": "2230"
     }
   ],
   "position": null
