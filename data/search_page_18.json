@@ -4,54 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=17&position=&radius=",
   "results": [
     {
-      "pk": 2287,
-      "franchise": 2,
-      "name": "BS MOL LAŠKO",
-      "address": "Celjska cesta 2",
-      "lat": 46.162431,
-      "lng": 15.23171,
-      "prices": {
-        "95": 1.554,
-        "dizel": 1.678,
-        "98": null,
-        "100": 1.885,
-        "dizel-premium": 2.129,
-        "avtoplin-lpg": null,
-        "KOEL": 1.301,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek, Sobota\n06:00-20:00\n\nNedelja, Praznik\n07:00-19:00\n",
-      "zip_code": "3270"
-    },
-    {
-      "pk": 2323,
-      "franchise": 2,
-      "name": "BS MOL KOPER LUKA",
-      "address": "Vojkovo nabrežje 38",
-      "lat": 45.55757,
-      "lng": 13.75353,
-      "prices": {
-        "95": 1.554,
-        "dizel": 1.678,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "Koper",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-21:00\n\nSobota, Nedelja, Praznik\n06:00-14:00\n",
-      "zip_code": "6000"
-    },
-    {
       "pk": 2332,
       "franchise": 2,
       "name": "BS MOL RAVNE",
@@ -602,6 +554,54 @@
       "direction": "",
       "open_hours": "",
       "zip_code": "2234"
+    },
+    {
+      "pk": 2357,
+      "franchise": 5,
+      "name": "SHELL TEPANJE",
+      "address": "Tepanje 4b",
+      "lat": 46.34088409645317,
+      "lng": 15.469610360423939,
+      "prices": {
+        "95": 1.563,
+        "dizel": 1.687,
+        "98": null,
+        "100": 1.899,
+        "dizel-premium": 0.001,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "",
+      "zip_code": "3210"
+    },
+    {
+      "pk": 2358,
+      "franchise": 5,
+      "name": "SHELL BREZOVICA",
+      "address": "Tržaška cesta 565",
+      "lat": 46.02261874034981,
+      "lng": 14.407761204034685,
+      "prices": {
+        "95": 1.563,
+        "dizel": 1.687,
+        "98": null,
+        "100": 1.899,
+        "dizel-premium": 2.139,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "",
+      "zip_code": "1351"
     }
   ],
   "position": null

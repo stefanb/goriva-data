@@ -4,54 +4,6 @@
   "previous": "https://goriva.si/api/v1/search/?format=json&franchise=&name=&o=&page=13&position=&radius=",
   "results": [
     {
-      "pk": 2272,
-      "franchise": 1,
-      "name": "PETROL BLED - SELIŠKA",
-      "address": "SELIŠKA CESTA 4C",
-      "lat": 46.370163,
-      "lng": 14.116395,
-      "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
-        "98": null,
-        "100": 1.873,
-        "dizel-premium": 2.121,
-        "avtoplin-lpg": 0.995,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n06:00-21:00\n\nSobota\n06:00-21:00\n\nNedelja, Praznik\n06:00-21:00\n",
-      "zip_code": "4260"
-    },
-    {
-      "pk": 2378,
-      "franchise": 1,
-      "name": "PETROL ARNOVSKI GOZD",
-      "address": "MALA PIREŠICA 23",
-      "lat": 46.26661,
-      "lng": 15.18996,
-      "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
-        "98": null,
-        "100": 1.873,
-        "dizel-premium": 2.121,
-        "avtoplin-lpg": 0.995,
-        "KOEL": null,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n05:00-22:00\n\nSobota\n06:00-22:00\n\nNedelja, Praznik\n06:00-22:00\n",
-      "zip_code": "3301"
-    },
-    {
       "pk": 769,
       "franchise": 2,
       "name": "BS MOL BRESTOVICA",
@@ -602,6 +554,54 @@
       "direction": "Koper",
       "open_hours": "Januar / Februar / Marec / Oktober / November / December\n07:00-20:00\n\nApril / Maj\n07:00-21:00\n\nJunij / Julij / Avgust / September\n07:00-22:00\n",
       "zip_code": "6280"
+    },
+    {
+      "pk": 813,
+      "franchise": 2,
+      "name": "BS MOL LESCE",
+      "address": "Hraška c. 17",
+      "lat": 46.365369,
+      "lng": 14.16032,
+      "prices": {
+        "95": 1.554,
+        "dizel": 1.678,
+        "98": null,
+        "100": 1.885,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "06:00-22:00\n",
+      "zip_code": "4248"
+    },
+    {
+      "pk": 814,
+      "franchise": 2,
+      "name": "BS MOL LIPOVCI",
+      "address": "Lipovci 243b",
+      "lat": 46.625125,
+      "lng": 16.214332,
+      "prices": {
+        "95": 1.554,
+        "dizel": 1.678,
+        "98": null,
+        "100": 1.885,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.301,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Ponedeljek, Torek, Sreda, Četrtek, Petek\n05:00-22:00\n\nSobota\n06:00-22:00\n\nNedelja, Praznik\n07:00-21:00\n",
+      "zip_code": "9231"
     }
   ],
   "position": null
