@@ -460,6 +460,54 @@
       "zip_code": "2310"
     },
     {
+      "pk": 2327,
+      "franchise": 15,
+      "name": "DISCONT OiL - BS Bezena",
+      "address": "Bezena 99",
+      "lat": 46.5497928,
+      "lng": 15.5378715,
+      "prices": {
+        "95": 1.552,
+        "dizel": 1.676,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": null,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "Odpiralni čas: PONEDELJEK - NEDELJA: 06:00 - 22:00",
+      "zip_code": "2342"
+    },
+    {
+      "pk": 2315,
+      "franchise": 21,
+      "name": "Bencinski servis STRANICE",
+      "address": "Osredek 33",
+      "lat": 46.36054099833075,
+      "lng": 15.385325730057207,
+      "prices": {
+        "95": 1.562,
+        "dizel": 1.689,
+        "98": null,
+        "100": null,
+        "dizel-premium": null,
+        "avtoplin-lpg": null,
+        "KOEL": 1.312,
+        "hvo": null,
+        "cng": null,
+        "lng": null
+      },
+      "distance": null,
+      "direction": "",
+      "open_hours": "ponedeljek-sobota  6-22 ure\r\nnedelja in prazniki   7-22 ure",
+      "zip_code": "3214"
+    },
+    {
       "pk": 2302,
       "franchise": 19,
       "name": "LOGO BS - Brezovica",
@@ -467,8 +515,8 @@
       "lat": 46.026026,
       "lng": 14.4284534,
       "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
+        "95": 1.563,
+        "dizel": 1.69,
         "98": null,
         "100": 2.084,
         "dizel-premium": null,
@@ -491,8 +539,8 @@
       "lat": 46.2955877,
       "lng": 14.4297645,
       "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
+        "95": 1.563,
+        "dizel": 1.69,
         "98": null,
         "100": null,
         "dizel-premium": null,
@@ -515,10 +563,10 @@
       "lat": 46.28633117675781,
       "lng": 15.176063537597656,
       "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
+        "95": 1.563,
+        "dizel": 1.69,
         "98": null,
-        "100": 1.873,
+        "100": 1.884,
         "dizel-premium": null,
         "avtoplin-lpg": null,
         "KOEL": 1.305,
@@ -539,8 +587,8 @@
       "lat": 46.1730598,
       "lng": 14.3212867,
       "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
+        "95": 1.563,
+        "dizel": 1.69,
         "98": null,
         "100": null,
         "dizel-premium": null,
@@ -554,54 +602,6 @@
       "direction": "",
       "open_hours": "6.00-22.00",
       "zip_code": "4220"
-    },
-    {
-      "pk": 2307,
-      "franchise": 19,
-      "name": "LOGO BS - Sodražica",
-      "address": "Cesta Notranjskega odreda 56",
-      "lat": 45.76375961303711,
-      "lng": 14.63137435913086,
-      "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
-        "98": null,
-        "100": null,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.305,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "5.30-22.00",
-      "zip_code": "1317"
-    },
-    {
-      "pk": 2324,
-      "franchise": 19,
-      "name": "LOGO BS - Grosuplje",
-      "address": "Ljubljanska cesta 62",
-      "lat": 45.96802,
-      "lng": 14.66103,
-      "prices": {
-        "95": 1.552,
-        "dizel": 1.678,
-        "98": null,
-        "100": 1.873,
-        "dizel-premium": null,
-        "avtoplin-lpg": null,
-        "KOEL": 1.305,
-        "hvo": null,
-        "cng": null,
-        "lng": null
-      },
-      "distance": null,
-      "direction": "",
-      "open_hours": "VSAK DAN 5,30 do 22,30",
-      "zip_code": "1290"
     }
   ],
   "position": null
